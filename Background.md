@@ -16,4 +16,4 @@ I tend to think of sclin as a "fantasy-lang" that incorporates design features I
 - Javascript type coercion
 - A lot of concepts associated with functional programming languages in general
 
-The challenge with sclin is to merge all of these potentially disparate features into a flexible design that can retain maximum expressiveness over a variety of programming paradigms.
+The challenge with sclin is to merge all of these potentially disparate features into a simple yet flexible design that can retain maximum expressiveness over a variety of programming paradigms.
