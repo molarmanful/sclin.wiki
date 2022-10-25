@@ -1,1 +1,1 @@
-Welcome to the sclin wiki!
+Welcome to the wiki for **sclin**, a stack-based language which merges the esoteric and practical to maximize expressiveness.
