@@ -47,3 +47,22 @@ Or if you wanted to get *really* unnecessarily fancy:
 ```
 6 8 10 rev - /
 ```
+
+The "elementary" stack combinators are `dup` (`a -> a a`), `pop` (`_ ->`), `swap` (`a b -> b a`), `rot` (`a b c -> b c a`), and `rot_` (`a b c -> c a b`). All of the combinators are listed in the following table, arranged by variations:
+
+| Elementary | Alters top few items        | Alters entire stack | Alters based on index |
+| ---------- | --------------------------- | ------------------- | --------------------- |
+| `dup`      | `dupd` `over` `ddup` `edup` | `dups`              | `pick`                |
+| `pop`      | `nip` `ppop` `qpop`         | `clr`               | `nix`                 |
+| `swap`     | `swapd` `tuck`              | `rev`               | `trade`               |
+| `rot`      |                             |                     | `roll`                |
+| `rot_`     |                             |                     | `roll_`               |
+
+Stack combinators can be compared to combinators found in functional programming languages. For example, `flip` in Haskell:
+
+```haskell
+flip f x y = f y x
+flip (-) 5 1 -- => -4
+```
+
+Is equivalent to `5 1 swap -` in sclin.
