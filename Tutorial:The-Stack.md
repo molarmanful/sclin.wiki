@@ -1,0 +1,49 @@
+sclin is a stack-based language, meaning that computations in sclin are primarily centered around a stack. (Wow, how insightful!) Whereas in other languages, you might do:
+
+```
+(6 + 8) * 5
+```
+
+In sclin, you might instead do:
+
+```
+6 8 + 5 *
+```
+
+Here's what the stack goes through:
+
+| Token | Stack  |
+| ----- | ------ |
+| `6`   | `6`    |
+| `8`   | `6 8`  |
+| `+`   | `14`   |
+| `5`   | `14 5` |
+| `*`   | `70`   |
+
+The stack serves as a way to both return as well as store data.
+
+# Stack Combinators
+
+On its own, the stack doesn't really have much use. However, stack combinators allow you to manipulate the stack, opening up a whole variety of options for stack-based computation. For example, let's say you wanted to write:
+
+```
+10 / (8 - 6)
+```
+
+In sclin, you could write:
+
+```
+10 8 6 - /
+```
+
+But you could also write:
+
+```
+8 6 - 10 swap /
+```
+
+Or if you wanted to get *really* unnecessarily fancy:
+
+```
+6 8 10 rev - /
+```

@@ -14,4 +14,4 @@ Download the [latest executable JAR from releases](https://github.com/molarmanfu
 
 Clone this repo, `cd` into it, and run `./mill sclin.assembly` (use `mill.bat` instead of `mill` if on Windows). The built JAR can be found at `out/sclin/assembly.dest/out.jar`. Verify that it works with `sclin --help`.
 
-`mill` will automatically download the necessary JRE/JDK dependencies, but as a guideline higher JRE/JDK versions are recommended.
+`mill` will automatically download the necessary JRE/JDK dependencies, but as a guideline more recent JRE/JDK versions are preferred.
