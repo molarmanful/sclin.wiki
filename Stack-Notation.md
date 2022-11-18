@@ -1,4 +1,4 @@
-In the [commands reference](https://github.com/molarmanful/sclin/blob/main/sclin-docs/commands.md), you may notice that each entry has a `Stack:` entry. These entries describe how the command affects the stack. Take for example the following signature for `swap`:
+In the [commands reference](https://github.com/molarmanful/sclin/blob/main/sclin-docs/commands.md), you may notice that each entry has a `Stack:` entry. These entries informally describe how the command affects the stack. Take for example the following signature for `swap`:
 
 ```
 a b -> b a
@@ -19,4 +19,9 @@ Looks kinda gnarly huh? Let's break it down.
 
 Other notations to know:
 
-- `a'` means that `a` will be vectorized
+- `a'` means that `a` vectorizes
+- `SEQ[NUM*]` means a `SEQ` containing 0 or more `NUM`s
+- `MAP[(STR => NUM)*]` means a `MAP` containing `STR` keys and `NUM` values
+- `a.x` means a value `x` that is an item in `a`
+- `a | b` means "`a` or `b`."
+- `f: x -> _` means a value `f` that evaluates using the stack signature `x -> _`.
