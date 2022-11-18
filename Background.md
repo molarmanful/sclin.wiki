@@ -12,18 +12,36 @@ At first, I began the reimplementation using F# - [flin](https://github.com/mola
 
 Most programming languages have what I call - for lack of a better term - "syntax noise." Here's a Javascript snippet to demonstrate what I mean:
 
-```
+```js
 [1, 2, 3, 4].map(function(x){
   return x + 1;
 });
 ```
 
-<!-- TODO: This part -->
+`,` `.`, `()`, `{}`, `function`, `return`, and `;` are all syntax noise. Not all syntax noise is "bad" - after all, most of these noises I just listed are nice indicators for your eyes to read. However, I personally find that I prefer this much more:
+
+```js
+[1, 2, 3, 4].map(x => x + 1)
+```
+
+It's more concise, it's more pleasant to write, and it's way cooler to look at (in my opinion). But of course, there are languages that can do this same task even *less* noisily. Take, for example, Haskell:
+
+```haskell
+map (+1) [1, 2, 3, 4]
+```
+
+Or K:
+
+```
+1+1 2 3 4
+```
+
+K's vectorization removes the need for a `map` function in this case, creating a piece of code that is elegantly compact and straightforward.
 
 I tend to think of sclin as a "fantasy-lang" that incorporates design features I like/want but may not necessarily be practical in a production environment. A few of these ideas include:
 
 - APL/J/K vectorization
-- [BQN](https://mlochbaum.github.io/BQN) nested iteration
+- How [BQN](https://mlochbaum.github.io/BQN) works with nested structures
 - Javascript type coercion
 - A lot of concepts associated with functional programming languages in general
 
