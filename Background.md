@@ -10,9 +10,20 @@ At first, I began the reimplementation using F# - [flin](https://github.com/mola
 
 # Motivations
 
+Most programming languages have what I call - for lack of a better term - "syntax noise." Here's a Javascript snippet to demonstrate what I mean:
+
+```
+[1, 2, 3, 4].map(function(x){
+  return x + 1;
+});
+```
+
+<!-- TODO: This part -->
+
 I tend to think of sclin as a "fantasy-lang" that incorporates design features I like/want but may not necessarily be practical in a production environment. A few of these ideas include:
 
 - APL/J/K vectorization
+- [BQN](https://mlochbaum.github.io/BQN) nested iteration
 - Javascript type coercion
 - A lot of concepts associated with functional programming languages in general
 
