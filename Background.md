@@ -42,7 +42,7 @@ I tend to think of sclin as a "fantasy-lang" that incorporates design features I
 
 - APL/J/K vectorization
 - How [BQN](https://mlochbaum.github.io/BQN) works with nested structures
-- Javascript type coercion
+- Javascript type coercion/"type fluidity"
 - A lot of concepts associated with functional programming languages in general
 
 The challenge with sclin is to merge all of these potentially disparate features into a simple yet flexible design that can retain maximum expressiveness over a variety of programming paradigms. Performance is currently not a priority; however, as sclin matures over time, this priority may change.
