@@ -13,8 +13,9 @@
       "Stack-Notation.md",
       "Parser-Specs.md",
       "Tutorial:-The-Stack.md",
+      "Tutorial:-NUM-TF-STR-FN-CMD.md",
       "Tutorial:-SEQ-ARR-MAP.md",
-      "Tutorial:-TRY-FUT.md",
+      "Tutorial:-ERR-TRY-FUT.md",
       "Tutorial:-Vectorization.md",
       "Tutorial:-Lines.md",
       "Tutorial:-Magic-Dot.md"
