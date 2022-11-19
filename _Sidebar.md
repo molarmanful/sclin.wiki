@@ -1,6 +1,6 @@
   * [Home](./Home)
-  * [Background](./Background)
   * [Installation](./Installation)
+  * [Background](./Background)
   * [Stack Notation](./Stack-Notation)
   * [Parser Specs](./Parser-Specs)
   * Tutorial

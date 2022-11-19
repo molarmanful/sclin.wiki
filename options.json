@@ -8,8 +8,8 @@
     "exclude": [],
     "order": [
       "Home.md",
-      "Background.md",
       "Installation.md",
+      "Background.md",
       "Stack-Notation.md",
       "Parser-Specs.md",
       "Tutorial:-The-Stack.md",
