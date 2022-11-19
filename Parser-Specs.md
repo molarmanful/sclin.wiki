@@ -10,7 +10,7 @@ Would parse to something like:
 NUM(1) NUM(2) CMD(dup) STR(test) CMD(++)
 ```
 
-Thanks to this super-simple syntax, sclin is able to parse code linearly - i.e. without backtracking - into a flat list instead of an AST tree.
+Thanks to this super-simple syntax, sclin is able to parse code linearly - i.e. without backtracking - into a flat list instead of an AST tree. The simple syntax also eliminates any parsing errors, since such checks are instead delegated to runtime.
 
 # Spaces
 
