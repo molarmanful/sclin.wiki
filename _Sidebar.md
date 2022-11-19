@@ -3,14 +3,16 @@
   * [Background](./Background)
   * [Stack Notation](./Stack-Notation)
   * [Parser Specs](./Parser-Specs)
+  * [Interpreter Specs](./Interpreter-Specs)
   * Tutorial
     * [The Stack](./Tutorial%3A-The-Stack)
     * Types
       * [NUM TF STR FN CMD](./Tutorial%3A-Types%3A-NUM-TF-STR-FN-CMD)
       * [SEQ ARR MAP](./Tutorial%3A-Types%3A-SEQ-ARR-MAP)
       * [ERR TRY FUT](./Tutorial%3A-Types%3A-ERR-TRY-FUT)
-    * [Vectorization](./Tutorial%3A-Vectorization)
     * [Lines](./Tutorial%3A-Lines)
+    * [Vectorization](./Tutorial%3A-Vectorization)
+    * [Scopes](./Tutorial%3A-Scopes)
     * [Magic Dot](./Tutorial%3A-Magic-Dot)
 
 

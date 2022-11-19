@@ -12,12 +12,14 @@
       "Background.md",
       "Stack-Notation.md",
       "Parser-Specs.md",
+      "Interpreter-Specs.md",
       "Tutorial:-The-Stack.md",
       "Tutorial:-Types:-NUM-TF-STR-FN-CMD.md",
       "Tutorial:-Types:-SEQ-ARR-MAP.md",
       "Tutorial:-Types:-ERR-TRY-FUT.md",
-      "Tutorial:-Vectorization.md",
       "Tutorial:-Lines.md",
+      "Tutorial:-Vectorization.md",
+      "Tutorial:-Scopes.md",
       "Tutorial:-Magic-Dot.md"
     ]
   },
