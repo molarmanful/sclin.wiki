@@ -37,6 +37,7 @@ The equivalent to lambdas or anonymous functions in other languages. `FN`s repre
 ```
 ( 6+ 5- 4* 3/ )
 ( "hello " swap ++ )
+\map
 ```
 
 # `CMD`
