@@ -25,6 +25,15 @@ Spaces are only necessary to separate consecutive `NUM`s and `CMD`s.
 => NUM(2.3) NUM(.4)
 ```
 
+# Parentheses/Brackets
+
+If a `CMD` consists only of the characters `()[]{}`, then the `CMD` is split into individual characters.
+
+```
+{[]}
+=> CMD({) CMD([) CMD(]) CMD(})
+```
+
 # Dot
 
 Normally treated as a decimal around numbers, `.` becomes a special form of `CMD` when not parsed as part of a number. Unlike other `CMD`s, `.` does not need whitespace around it to parse as a `CMD`. Note that a trailing decimal after a `NUM` is not parsed as part of the `NUM`, but rather as a separate `CMD`.
