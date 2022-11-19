@@ -32,4 +32,19 @@ Pretty much self-explanatory. Adding a `.` in front of the string makes it possi
 
 # `FN`
 
+The equivalent to lambdas or anonymous functions in other languages. `FN`s represent their code as a parsed list; this allows them to be manipulated in a variety of strange ways seldom found in other languages.
+
+```
+( 6+ 5- 4* 3/ )
+( "hello " swap ++ )
+```
+
 # `CMD`
+
+`CMD`s are almost exclusively used internally by sclin to distinguish between commands. Documentation of built-in commands can be found [here](https://github.com/molarmanful/sclin/blob/main/sclin-docs/commands.md).
+
+```
++
+map
+()
+```
