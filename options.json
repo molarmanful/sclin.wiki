@@ -1,0 +1,28 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "Home.md",
+      "Background.md",
+      "Installation.md",
+      "Stack-Notation.md",
+      "Parser-Specs.md",
+      "Tutorial:-The-Stack.md",
+      "Tutorial:-SEQ-ARR-MAP.md",
+      "Tutorial:-TRY-FUT.md",
+      "Tutorial:-Vectorization.md",
+      "Tutorial:-Lines.md",
+      "Tutorial:-Magic-Dot.md"
+    ]
+  },
+  "separator": ":-",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
