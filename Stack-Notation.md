@@ -1,4 +1,4 @@
-In the [commands reference](https://github.com/molarmanful/sclin/blob/main/sclin-docs/commands.md), you may notice that each entry has a `Stack:` entry. These entries informally describe how the command affects the stack. Take for example the following signature for `swap`:
+In the [commands reference](https://github.com/molarmanful/sclin/blob/main/sclin-docs/commands.md), you may notice that each command has a `Stack:` entry. These entries informally describe how the command affects the stack. Take for example the following signature for `swap`:
 
 ```
 a b -> b a
