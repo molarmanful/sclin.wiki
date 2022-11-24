@@ -17,4 +17,11 @@ $W
 1rep
 ```
 
+A common pattern to get an idea of what's in the `SEQ` is to use `tk` ("take") and `>A` ("to `ARR`):
+
+```
+$W 10tk >A
+=> [0 1 2 3 4 5 6 7 8 9]
+```
+
 # `MAP`

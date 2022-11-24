@@ -10,7 +10,7 @@ At first, I began the reimplementation using F# - [flin](https://github.com/mola
 
 # Motivations
 
-Most programming languages have what I call - for lack of a better term - "syntax noise." Here's a Javascript snippet to demonstrate what I mean:
+Most programming languages have what I call - for lack of a better term - "syntax noise." ("Boilerplate" seems to be a reasonably synonymous term?) Here's a Javascript snippet to demonstrate what I mean:
 
 ```js
 [1, 2, 3, 4].map(function(x){
@@ -18,7 +18,7 @@ Most programming languages have what I call - for lack of a better term - "synta
 });
 ```
 
-`,` `.`, `()`, `{}`, `function`, `return`, and `;` are all syntax noise. Not all syntax noise is "bad" - after all, most of these noises I just listed are nice indicators for your eyes to read. However, I personally find that I prefer this much more:
+`,` `.`, `()`, `{}`, `function`, `return`, and `;` are all syntax noise. Not all syntax noise is "bad" - after all, most of these noises I just listed are nice indicators not just for your eyes to read, but also for the parser. However, I personally find that I prefer this much more:
 
 ```js
 [1, 2, 3, 4].map(x => x + 1)
