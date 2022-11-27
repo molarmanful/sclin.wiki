@@ -3,11 +3,11 @@
   * [Background](./Background)
   * Tutorial
     * [The Stack](./Tutorial%3A-The-Stack)
+    * [Lines](./Tutorial%3A-Lines)
     * Types
       * [NUM TF STR FN CMD](./Tutorial%3A-Types%3A-NUM-TF-STR-FN-CMD)
       * [ARR SEQ MAP](./Tutorial%3A-Types%3A-ARR-SEQ-MAP)
       * [ERR TRY TASK FUT](./Tutorial%3A-Types%3A-ERR-TRY-TASK-FUT)
-    * [Lines](./Tutorial%3A-Lines)
     * [Vectorization](./Tutorial%3A-Vectorization)
     * [Scopes](./Tutorial%3A-Scopes)
     * [Magic Dot](./Tutorial%3A-Magic-Dot)
