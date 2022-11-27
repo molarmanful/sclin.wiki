@@ -10,9 +10,6 @@
       "Home.md",
       "Installation.md",
       "Background.md",
-      "Stack-Notation.md",
-      "Parser-Specs.md",
-      "Interpreter-Specs.md",
       "Tutorial:-The-Stack.md",
       "Tutorial:-Types:-NUM-TF-STR-FN-CMD.md",
       "Tutorial:-Types:-ARR-SEQ-MAP.md",
@@ -20,7 +17,10 @@
       "Tutorial:-Lines.md",
       "Tutorial:-Vectorization.md",
       "Tutorial:-Scopes.md",
-      "Tutorial:-Magic-Dot.md"
+      "Tutorial:-Magic-Dot.md",
+      "Stack-Notation.md",
+      "Parser-Specs.md",
+      "Interpreter-Specs.md"
     ]
   },
   "separator": ":-",
