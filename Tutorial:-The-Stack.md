@@ -12,15 +12,15 @@ In sclin, you might instead do:
 
 Here's what the stack goes through:
 
-| Token | Stack  |
-| ----- | ------ |
-| `6`   | `6`    |
-| `8`   | `6 8`  |
-| `+`   | `14`   |
-| `5`   | `14 5` |
-| `*`   | `70`   |
+| Token | Meaning                                | Stack  |
+| ----- | -------------------------------------- | ------ |
+| `6`   | push 6                                 | `6`    |
+| `8`   | push 8                                 | `6 8`  |
+| `+`   | pop top 2 items, add, push result      | `14`   |
+| `5`   | push 5                                 | `14 5` |
+| `*`   | pop top 2 items, multiply, push result | `70`   |
 
-The stack serves as a way to both return as well as store data.
+The stack serves as a way to both return and store data.
 
 # Stack Combinators
 
