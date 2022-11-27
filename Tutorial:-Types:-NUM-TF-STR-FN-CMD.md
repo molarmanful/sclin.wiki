@@ -30,6 +30,36 @@ Pretty much self-explanatory. Adding a `.` in front of the string makes it possi
 ."this is a newline: \n"
 ```
 
+Multiline `STR`s can be created with the help of ``` ` ```:
+
+```
+``
+1 2 3
+4 5 6
+`
+=> "1 2 3\n 4 5 6"
+```
+
+This consumes subsequent lines until a line with the specified query is found (in this case, ``` ` ```). Another example:
+
+```
+`#a
+asdf
+qwer
+#a "ty"++
+=> "asdf\nqwerty"
+```
+
+A quirk of this `STR` builder is that the line that matches the query will execute in full after the `STR` is constructed. In the above examples, ``` ` ``` and ```#a``` do not do anything, but something like this would still work:
+
+```
+`__
+asdf
+qwer
+__ "ty"++
+=> "rewq\nfdsaty"
+```
+
 # `FN`
 
 The equivalent to lambdas or anonymous functions in other languages. `FN`s represent their code as a parsed list; this allows them to be manipulated in a variety of strange ways seldom found in other languages.
@@ -40,6 +70,8 @@ The equivalent to lambdas or anonymous functions in other languages. `FN`s repre
 \map
 ```
 
+Each `FN` also has data about which file and line number they were created at so that multi-line/multi-file commands can work properly.
+
 # `CMD`
 
 `CMD`s are almost exclusively used internally by sclin to distinguish between commands. Documentation of built-in commands can be found [here](https://github.com/molarmanful/sclin/blob/main/sclin-docs/commands.md).
@@ -49,3 +81,13 @@ The equivalent to lambdas or anonymous functions in other languages. `FN`s repre
 map
 ()
 ```
+
+Some `CMD`s have special functionality, especially if they start with certain characters.
+
+- `CMD`s starting with `#` are simply ignored.
+- `CMD`s starting with `\` are converted to `FN`; `\map` becomes `( map )`.
+- `CMD`s starting with ``` ` ``` begin building multiline strings.
+- `CMD`s starting with `$` and `=$` get and set local variables, respectively.
+- `CMD`s starting with `$$` and `=$$` get and set global variables, respectively.
+
+A more subtle thing to keep in mind is that `CMD`s containing `(` or `)` are treated as parentheses when building `FN`s. This allows for interactions like `)~` in `( 1 1+ )~` to evaluate properly.
