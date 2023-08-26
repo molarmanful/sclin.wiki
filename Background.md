@@ -24,7 +24,7 @@ Most programming languages have what I call - for lack of a better term - "synta
 [1, 2, 3, 4].map(x => x + 1)
 ```
 
-It's more concise, it's more pleasant to write, and it's way cooler to look at (in my opinion). But of course, there are languages that can do this same task even *less* noisily. Take, for example, Haskell:
+It's more concise, it's more pleasant to write, and it's way cooler to look at (in my opinion). But of course, there are languages that can do this same task even *less* "noisily." Take, for example, Haskell:
 
 ```haskell
 map (+1) [1, 2, 3, 4]
