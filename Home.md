@@ -1,1 +1,1 @@
-Welcome to the wiki for **sclin**, a stack-based programming language that merges esoteric and practical into an unusually expressive language.
+Welcome to the wiki for **sclin**, a stack-based programming language that merges esoteric and practical into an unusually expressive system.
