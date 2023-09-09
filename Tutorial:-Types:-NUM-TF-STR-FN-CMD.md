@@ -70,7 +70,14 @@ The equivalent to lambdas or anonymous functions in other languages. `FN`s repre
 \map
 ```
 
-Each `FN` also has data about which file and line number they were created at so that multi-line/multi-file commands can work properly.
+Function arguments can be simulated via `->` or `)=`:
+
+```
+( \a -> \a 1+ )
+(( a b )= $b $a * )
+```
+
+Each `FN` contains data on which file and line number they were created at so that multi-line/multi-file commands can work properly.
 
 # `CMD`
 

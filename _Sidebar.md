@@ -11,6 +11,7 @@
     * [Vectorization](./Tutorial%3A-Vectorization)
     * [Scopes](./Tutorial%3A-Scopes)
     * [Magic Dot](./Tutorial%3A-Magic-Dot)
+    * [Sort Order](./Tutorial%3A-Sort-Order)
   * [Stack Notation](./Stack-Notation)
   * [Parser Specs](./Parser-Specs)
   * [Interpreter Specs](./Interpreter-Specs)
