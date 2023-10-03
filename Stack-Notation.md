@@ -1,6 +1,6 @@
 > _**Dev Note**: I am not too happy with the current notation, so this may be subject to change in the future. I am also thinking about backing the notation with a proper type-checker implementation._
 
-In the [commands reference](https://github.com/molarmanful/sclin/blob/main/sclin-docs/commands.md), you may notice that each command has a `Stack:` entry. These entries informally describe how the command affects the stack. Take for example the following signature for `swap`:
+In the [commands reference](/Commands.md), you may notice that each command has a `Stack:` entry. These entries informally describe how the command affects the stack. Take for example the following signature for `swap`:
 
 ```
 a b -> b a

@@ -81,7 +81,7 @@ Each `FN` contains data on which file and line number they were created at so th
 
 # `CMD`
 
-`CMD`s are almost exclusively used internally by sclin to distinguish between commands. Documentation of built-in commands can be found [here](https://github.com/molarmanful/sclin/blob/main/sclin-docs/commands.md).
+`CMD`s are almost exclusively used internally by sclin to distinguish between commands. Documentation of built-in commands can be found [here](/Commands.md).
 
 ```
 +
