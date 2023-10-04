@@ -2154,7 +2154,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [9 2 5 0 7 3 8 6 4 1]
+-> [7 4 8 9 3 0 6 1 2 5]
 ```
 
 
@@ -2198,7 +2198,7 @@ Stack: ``` a[_*] -> SEQ' ```
 Cartesian product of iterable-of-iterables `a` to `n`.
 ```
 ["abc" "def" "ghi"] Q* >A
--> ["adg" "adh" "adi" "aeg" "aeh" "aei" "afg" "afh" "afi" "bdg" "bdh" "bdi" "beg" "beh" "bei" "bfg" "bfh" "bfi" "cdg" "cdh" "cdi" "ceg" "ceh" "cei" "cfg" "cfh" "cfi"]
+-> [[…] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […]]
 ```
 
 
@@ -2887,7 +2887,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [1 5 2 3 4]
+-> [1 5 2 4 3]
 ```
 
 
