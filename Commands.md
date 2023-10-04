@@ -1280,21 +1280,21 @@ Concatenates `a` and `b`.
 
 ## CMD: [``` <+ ```](#cmd--37)
 
-Stack: ``` a b -> _ ```
+Stack: ``` a (b _[_*]) -> _[a, b*] ```
 
 Prepends `a` to `b`.
 
 
 ## CMD: [``` +> ```](#cmd--38)
 
-Stack: ``` a b -> _ ```
+Stack: ``` (a _[_*]) b -> _[a*, b] ```
 
 Appends `b` to `a`.
 
 
 ## CMD: [``` +< ```](#cmd--39)
 
-Stack: ``` a -> _ _[_*] ```
+Stack: ``` _[a, b*] -> a _[b*] ```
 
 Uncons; push first item and rest of `a`.
 
@@ -2154,7 +2154,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [7 8 0 6 2 5 9 3 1 4]
+-> [3 2 5 9 1 4 0 8 7 6]
 ```
 
 
@@ -2887,7 +2887,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [1 2 3 5 4]
+-> [4 1 2 5 3]
 ```
 
 
