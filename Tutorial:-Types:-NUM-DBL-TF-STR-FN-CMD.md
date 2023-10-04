@@ -2,7 +2,7 @@
 
 `NUM`s in sclin are backed by [Spire](https://typelevel.org/spire/) `Real`s, allowing for robust exact and inexact representation of arbitrarily large/precise real numbers. These numbers retain exactness for all integer, rational, and even trigonometric numbers; they only become inexact when dealing with irrational roots.
 
-0 is falsy; all other `NUMS` are truthy.
+0 is falsy; all other `NUM`s are truthy.
 
 ```
 1234
