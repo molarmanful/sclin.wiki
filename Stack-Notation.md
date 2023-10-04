@@ -19,7 +19,7 @@ Looks kinda gnarly right? Let's break it down.
 - `a @ n` means that `a` is located `n` from top of the stack (0-indexed). So `n = 0` is the top of the stack, `n = 1` is second from the top of the stack, `n = 2` is third from the top of the stack, etc.
 - `b*` means that 0 or more items are filled out at that location in the stack.
 
-Other notations to know:
+Other notation to know:
 
 - `a'` means that `a` vectorizes
 - `SEQ[NUM*]` means a `SEQ` containing 0 or more `NUM`s

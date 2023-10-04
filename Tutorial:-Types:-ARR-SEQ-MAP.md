@@ -2,7 +2,7 @@
 
 Backed by a Scala `Vector`, `ARR` is a general-purpose collection equivalent to lists/arrays in other languages.
 
-Empty `ARR`s are falsy, all other `ARR`s are truthy.
+Empty `ARR` is falsy; all other `ARR`s are truthy.
 
 ```
 [1 2 3 4]
@@ -14,7 +14,7 @@ Empty `ARR`s are falsy, all other `ARR`s are truthy.
 
 `SEQ` is backed by a Scala `LazyList`. Unlike `ARR`, `SEQ` is a lazy collection, meaning that computations on `SEQ` are only executed when necessary. This allows for abstract representations of very large or even infinite lists - at the minor inconvenience of not being able to directly view the computations.
 
-Empty `SEQ`s are falsy, all other `SEQ`s are truthy.
+Empty `SEQ` is falsy; all other `SEQ`s are truthy.
 
 ```
 $W
@@ -32,9 +32,21 @@ $W 10tk >A
 
 `MAP` is a collection of key-value pairs backed by a Scala `VectorMap`. Each key-value pair is represented as a length-2 `ARR`, which is automatically collected inside `{` `}`. `MAP`s preserve insertion order.
 
+Empty `MAP` is falsy; all other `MAP`s are truthy.
+
 ```
 { ["a" 1] ["b" 2] ["c" 3] }
 { "a" 1, "b" 2, "c" 3, }
+```
+
+A multiline version that is potentially more readable:
+
+```
+{.
+  "a" 1 ,.
+  "b" 2 ,.
+  "c" 3 ,.
+}
 ```
 
 Multiline strings can also be parsed into `MAP`s using `>>M`. After each line is executed, the top 2 items on each iteration's stack become the key-value pair.
