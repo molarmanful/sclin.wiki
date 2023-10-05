@@ -30,23 +30,23 @@ $W 10tk >A
 
 # `MAP`
 
-`MAP` is a collection of key-value pairs backed by a Scala `VectorMap`. Each key-value pair is represented as a length-2 `ARR`, which is automatically collected inside `{` `}`. `MAP`s preserve insertion order.
+`MAP` is a collection of key-value pairs backed by a Scala `VectorMap`. Each key-value pair is represented as a length-2 `ARR`, which is automatically collected inside `[` `]:`. `MAP`s preserve insertion order.
 
 Empty `MAP` is falsy; all other `MAP`s are truthy.
 
 ```
-{ ["a" 1] ["b" 2] ["c" 3] }
-{ "a" 1, "b" 2, "c" 3, }
+[ ["a" 1] ["b" 2] ["c" 3] ]:
+[ "a" 1, "b" 2, "c" 3, ]:
 ```
 
 A multiline version that is potentially more readable:
 
 ```
-{.
+[.
   "a" 1 ,.
   "b" 2 ,.
   "c" 3 ,.
-}
+]:
 ```
 
 Multiline strings can also be parsed into `MAP`s using `>>M`. After each line is executed, the top 2 items on each iteration's stack become the key-value pair.
