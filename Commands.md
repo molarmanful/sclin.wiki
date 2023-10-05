@@ -26,7 +26,7 @@
 [``` $F ```](#cmd-f-1)
 [``` () ```](#cmd--4)
 [``` [] ```](#cmd--5)
-[``` {} ```](#cmd--6)
+[``` []: ```](#cmd--6)
 [``` ()~ ```](#cmd--7)
 [``` ()! ```](#cmd--8)
 [``` $PI ```](#cmd-pi)
@@ -489,7 +489,7 @@ Stack: ``` a -> STR ```
 
 Converts `a` from `ANY` to JSON.
 ```
-{"a" 1, "b" 2, "c" [3 4] , } >js
+["a" 1, "b" 2, "c" [3 4] , ]: >js
 -> "{\"a\":1,\"b\":2,\"c\":[3,4]}"
 ```
 
@@ -529,7 +529,7 @@ Stack: ``` -> ARR ```
 Empty `ARR`.
 
 
-# CMD: [``` {} ```](#cmd--6)
+# CMD: [``` []: ```](#cmd--6)
 
 Stack: ``` -> MAP ```
 
@@ -1331,7 +1331,7 @@ If `a` is `MAP`, then removal is performed on keys instead of values.
 -> [1 3 4]
 ```
 ```
-{0 1, 2 3, } 2-`
+[0 1, 2 3, ]: 2-`
 -> {0=>1}
 ```
 
@@ -2039,7 +2039,7 @@ Stack: ``` a -> (SEQ | ARR)[ARR[k v]*] ```
 -> [[0 "a"] [1 "b"] [2 "c"] [3 "d"]]
 ```
 ```
-{"x""a", "y""b", "z""c", } >kv >A
+["x""a", "y""b", "z""c", ]: >kv >A
 -> [["x" "a"] ["y" "b"] ["z" "c"]]
 ```
 
@@ -2061,7 +2061,7 @@ Stack: ``` a -> SEQ | ARR ```
 
 Keys in `a`.
 ```
-{"x" "a", "y" "b", "z" "c", } >k >A
+["x" "a", "y" "b", "z" "c", ]: >k >A
 -> ["x" "y" "z"]
 ```
 
@@ -2072,7 +2072,7 @@ Stack: ``` a -> SEQ | ARR ```
 
 Values in `a`.
 ```
-{"x""a", "y""b", "z""c", } >v >A
+["x""a", "y""b", "z""c", ]: >v >A
 -> ["a" "b" "c"]
 ```
 
@@ -2154,7 +2154,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [5 0 8 9 4 3 6 7 1 2]
+-> [6 3 7 2 5 4 0 1 8 9]
 ```
 
 
@@ -2492,7 +2492,7 @@ where `x` is the element.
 -> [2 3 4 5]
 ```
 ```
-{0 1, 2 3, 4 5, } ( over + ) map
+[0 1, 2 3, 4 5, ]: ( over + ) map
 -> {0=>1 2=>5 4=>9}
 ```
 
@@ -2538,7 +2538,7 @@ Iterables of differing length truncate to the shorter length when zipped.
 -> [3 5]
 ```
 ```
-[1 2 3 4] {1 "a", 3 "b", "x" "c", } \, zip
+[1 2 3 4] [1 "a", 3 "b", "x" "c", ]: \, zip
 -> [[1 [1 "a"]] [2 [3 "b"]] [3 ["x" "c"]]]
 ```
 
@@ -2558,7 +2558,7 @@ uses `c` and `d` as fill elements for `a` and `b` respectively.
 -> [3 5 3 4]
 ```
 ```
-[1 2 3 4] {1 "a", 3 "b", "x" "c", } UN UN \, zip~
+[1 2 3 4] [1 "a", 3 "b", "x" "c", ]: UN UN \, zip~
 -> [[1 [1 "a"]] [2 [3 "b"]] [3 ["x" "c"]] [4 UN]]
 ```
 
@@ -2722,7 +2722,7 @@ Stack: ``` a f' -> _' ```
 
 A multi-purpose function for creating, modifying, and traversing nested structures.
 ```
-[[1 2] 3 4 { "a" 5, "b" [6 7] , }] ( dups f>o ) walk
+[[1 2] 3 4 [ "a" 5, "b" [6 7] , ]: ] ( dups f>o ) walk
 -> [[1 2] 3 4 {"a"=>5 "b"=>[6 7]}]
 [[[1 2] 3 4 {"a"=>5 "b"=>[6 7]}]]
 [[1 2]]
@@ -2737,7 +2737,7 @@ A multi-purpose function for creating, modifying, and traversing nested structur
 [7]
 ```
 ```
-[[1 2] 3 4 { "a" 5, "b" [6 7] , }] ( dup len 0> ( dup +` ) &# ) walk
+[[1 2] 3 4 [ "a" 5, "b" [6 7] , ]: ] ( dup len 0> ( dup +` ) &# ) walk
 -> [[1 2 1 2] 3 4 {"a"=>5 "b"=>[6 7 6 7]} [1 2 1 2] 3 4 {"a"=>5 "b"=>[6 7 6 7]}]
 ```
 
@@ -2887,7 +2887,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [2 5 3 4 1]
+-> [5 4 3 2 1]
 ```
 
 
