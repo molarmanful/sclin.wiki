@@ -1223,16 +1223,16 @@ $PI >n/d
 
 # CMD: [``` prec? ```](#cmd-prec)
 
-Stack: ``` (a >NUM)' -> ARR[NUM NUM]' ```
+Stack: ``` (a >NUM)' -> TF' ```
 
 Whether `a` is an exact value (i.e. represented in full precision).
 ```
 2 3/ prec?
--> 1
+-> $T
 ```
 ```
 $PI prec?
--> 0
+-> $F
 ```
 
 
@@ -2154,7 +2154,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [0 9 5 4 7 2 8 3 6 1]
+-> [9 7 4 2 1 0 5 3 8 6]
 ```
 
 
@@ -2887,7 +2887,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [1 3 5 4 2]
+-> [4 3 5 2 1]
 ```
 
 
