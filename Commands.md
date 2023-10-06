@@ -1843,7 +1843,7 @@ Sets value at index `i` in `a` to `b`.
 
 # CMD: [``` :/= ```](#cmd--88)
 
-Stack: ``` a b (i >SEQ) -> x ```
+Stack: ``` a (m >MAP) -> x ```
 
 [``` := ```](#cmd--87) with `i` folded over `a`.
 
@@ -1857,7 +1857,7 @@ Modifies value at index `i` using `f`.
 
 # CMD: [``` :/% ```](#cmd--90)
 
-Stack: ``` a b (i >SEQ) -> x ```
+Stack: ``` a (m >MAP[(_ => (_ >FN))*]) -> x ```
 
 [``` :% ```](#cmd--89) with `i` folded over `a`.
 
@@ -2078,7 +2078,7 @@ Stack: ``` a -> (SEQ | ARR)[ARR[k v]*] ```
 
 # CMD: [``` =>kv ```](#cmd-kv-1)
 
-Stack: ``` a -> MAP[(_ => _)*] ```
+Stack: ``` a -> MAP ```
 
 [``` >kv ```](#cmd-kv) and [``` >M ```](#cmd-m).
 ```
@@ -2186,7 +2186,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [4 0 3 8 7 2 5 1 6 9]
+-> [4 2 1 9 3 6 7 5 0 8]
 ```
 
 
@@ -2919,7 +2919,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [3 2 1 4 5]
+-> [1 3 4 5 2]
 ```
 
 
