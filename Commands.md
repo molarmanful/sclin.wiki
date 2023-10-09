@@ -92,23 +92,25 @@
 [``` g@@ ```](#cmd-g-3)
 [``` g@~ ```](#cmd-g-4)
 [``` &# ```](#cmd--24)
-[``` |# ```](#cmd--25)
-[``` ?# ```](#cmd--26)
-[``` ??# ```](#cmd--27)
-[``` *# ```](#cmd--28)
-[``` !# ```](#cmd--29)
+[``` &&# ```](#cmd--25)
+[``` |# ```](#cmd--26)
+[``` ||# ```](#cmd--27)
+[``` ?# ```](#cmd--28)
+[``` ??# ```](#cmd--29)
+[``` *# ```](#cmd--30)
+[``` !# ```](#cmd--31)
 [``` !Q ```](#cmd-q-2)
 [``` ~Q ```](#cmd-q-3)
-[``` >! ```](#cmd--30)
-[``` ' ```](#cmd--31)
+[``` >! ```](#cmd--32)
+[``` ' ```](#cmd--33)
 [``` '_ ```](#cmd-_)
 [``` end ```](#cmd-end)
 [``` E ```](#cmd-e-2)
 [``` I ```](#cmd-i-1)
 [``` I? ```](#cmd-i-2)
 [``` |_ ```](#cmd-_-1)
-[``` |~ ```](#cmd--32)
-[``` |^ ```](#cmd--33)
+[``` |~ ```](#cmd--34)
+[``` |^ ```](#cmd--35)
 [``` X>b ```](#cmd-xb)
 [``` b>X ```](#cmd-bx)
 [``` >n/d ```](#cmd-nd-1)
@@ -116,31 +118,31 @@
 [``` _ ```](#cmd-_-2)
 [``` __ ```](#cmd-__)
 [``` _` ```](#cmd-_-3)
-[``` + ```](#cmd--34)
-[``` ++ ```](#cmd--35)
-[``` +` ```](#cmd--36)
-[``` <+ ```](#cmd--37)
-[``` +> ```](#cmd--38)
-[``` +< ```](#cmd--39)
-[``` >+ ```](#cmd--40)
+[``` + ```](#cmd--36)
+[``` ++ ```](#cmd--37)
+[``` +` ```](#cmd--38)
+[``` <+ ```](#cmd--39)
+[``` +> ```](#cmd--40)
+[``` +< ```](#cmd--41)
+[``` >+ ```](#cmd--42)
 [``` - ```](#cmd---1)
 [``` -- ```](#cmd---)
 [``` -` ```](#cmd---2)
-[``` * ```](#cmd--41)
-[``` ** ```](#cmd--42)
-[``` *` ```](#cmd--43)
-[``` / ```](#cmd--44)
-[``` /~ ```](#cmd--45)
-[``` // ```](#cmd--46)
-[``` /` ```](#cmd--47)
-[``` % ```](#cmd--48)
-[``` /% ```](#cmd--49)
-[``` %% ```](#cmd--50)
-[``` %` ```](#cmd--51)
-[``` ^ ```](#cmd--52)
-[``` ^~ ```](#cmd--53)
-[``` ^^ ```](#cmd--54)
-[``` ^` ```](#cmd--55)
+[``` * ```](#cmd--43)
+[``` ** ```](#cmd--44)
+[``` *` ```](#cmd--45)
+[``` / ```](#cmd--46)
+[``` /~ ```](#cmd--47)
+[``` // ```](#cmd--48)
+[``` /` ```](#cmd--49)
+[``` % ```](#cmd--50)
+[``` /% ```](#cmd--51)
+[``` %% ```](#cmd--52)
+[``` %` ```](#cmd--53)
+[``` ^ ```](#cmd--54)
+[``` ^~ ```](#cmd--55)
+[``` ^^ ```](#cmd--56)
+[``` ^` ```](#cmd--57)
 [``` e^ ```](#cmd-e-3)
 [``` abs ```](#cmd-abs)
 [``` sin ```](#cmd-sin)
@@ -161,54 +163,58 @@
 [``` logX ```](#cmd-logx)
 [``` P? ```](#cmd-p-1)
 [``` P/ ```](#cmd-p-2)
-[``` ! ```](#cmd--56)
-[``` !` ```](#cmd--57)
-[``` & ```](#cmd--58)
-[``` && ```](#cmd--59)
-[``` &` ```](#cmd--60)
-[``` &&` ```](#cmd--61)
-[``` | ```](#cmd--62)
-[``` || ```](#cmd--63)
-[``` |` ```](#cmd--64)
-[``` ||` ```](#cmd--65)
-[``` <=> ```](#cmd--66)
-[``` <=>` ```](#cmd--67)
-[``` = ```](#cmd--68)
-[``` =` ```](#cmd--69)
-[``` == ```](#cmd--70)
-[``` ==` ```](#cmd--71)
-[``` != ```](#cmd--72)
-[``` !=` ```](#cmd--73)
-[``` !== ```](#cmd--74)
-[``` !==` ```](#cmd--75)
-[``` < ```](#cmd--76)
-[``` <` ```](#cmd--77)
-[``` > ```](#cmd--78)
-[``` >` ```](#cmd--79)
-[``` <= ```](#cmd--80)
-[``` <=` ```](#cmd--81)
-[``` >= ```](#cmd--82)
-[``` >=` ```](#cmd--83)
-[``` : ```](#cmd--84)
+[``` ! ```](#cmd--58)
+[``` !` ```](#cmd--59)
+[``` & ```](#cmd--60)
+[``` && ```](#cmd--61)
+[``` &` ```](#cmd--62)
+[``` &&` ```](#cmd--63)
+[``` | ```](#cmd--64)
+[``` || ```](#cmd--65)
+[``` |` ```](#cmd--66)
+[``` ||` ```](#cmd--67)
+[``` <=> ```](#cmd--68)
+[``` <=>` ```](#cmd--69)
+[``` = ```](#cmd--70)
+[``` =` ```](#cmd--71)
+[``` == ```](#cmd--72)
+[``` ==` ```](#cmd--73)
+[``` != ```](#cmd--74)
+[``` !=` ```](#cmd--75)
+[``` !== ```](#cmd--76)
+[``` !==` ```](#cmd--77)
+[``` < ```](#cmd--78)
+[``` <` ```](#cmd--79)
+[``` > ```](#cmd--80)
+[``` >` ```](#cmd--81)
+[``` <= ```](#cmd--82)
+[``` <=` ```](#cmd--83)
+[``` >= ```](#cmd--84)
+[``` >=` ```](#cmd--85)
+[``` : ```](#cmd--86)
 [``` :r ```](#cmd-r)
-[``` :` ```](#cmd--85)
-[``` :* ```](#cmd--86)
-[``` :/ ```](#cmd--87)
-[``` := ```](#cmd--88)
-[``` :*= ```](#cmd--89)
-[``` :/= ```](#cmd--90)
-[``` :% ```](#cmd--91)
-[``` :*% ```](#cmd--92)
-[``` :/% ```](#cmd--93)
+[``` :` ```](#cmd--87)
+[``` :* ```](#cmd--88)
+[``` :/ ```](#cmd--89)
+[``` := ```](#cmd--90)
+[``` :*= ```](#cmd--91)
+[``` :/= ```](#cmd--92)
+[``` :% ```](#cmd--93)
+[``` :*% ```](#cmd--94)
+[``` :/% ```](#cmd--95)
 [``` :- ```](#cmd---3)
-[``` :? ```](#cmd--94)
-[``` :?` ```](#cmd--95)
+[``` :? ```](#cmd--96)
+[``` :?` ```](#cmd--97)
 [``` len ```](#cmd-len)
-[``` , ```](#cmd--96)
-[``` ,, ```](#cmd--97)
-[``` ,' ```](#cmd--98)
-[``` ,,' ```](#cmd--99)
-[``` ,` ```](#cmd--100)
+[``` shape ```](#cmd-shape)
+[``` shape^ ```](#cmd-shape-1)
+[``` rank ```](#cmd-rank)
+[``` rank^ ```](#cmd-rank-1)
+[``` , ```](#cmd--98)
+[``` ,, ```](#cmd--99)
+[``` ,' ```](#cmd--100)
+[``` ,,' ```](#cmd--101)
+[``` ,` ```](#cmd--102)
 [``` ,_ ```](#cmd-_-4)
 [``` ,,_ ```](#cmd-_-5)
 [``` tk ```](#cmd-tk)
@@ -250,28 +256,28 @@
 [``` padc` ```](#cmd-padc-1)
 [``` S>c ```](#cmd-sc)
 [``` c>S ```](#cmd-cs)
-[``` <> ```](#cmd--101)
-[``` <>: ```](#cmd--102)
+[``` <> ```](#cmd--103)
+[``` <>: ```](#cmd--104)
 [``` c<> ```](#cmd-c)
 [``` w<> ```](#cmd-w-1)
 [``` n<> ```](#cmd-n-4)
 [``` s<> ```](#cmd-s-2)
-[``` >< ```](#cmd--103)
+[``` >< ```](#cmd--105)
 [``` c>< ```](#cmd-c-1)
 [``` w>< ```](#cmd-w-2)
 [``` n>< ```](#cmd-n-5)
 [``` A>a ```](#cmd-aa)
 [``` a>A ```](#cmd-aa-1)
 [``` >Aa ```](#cmd-aa-2)
-[``` /? ```](#cmd--104)
-[``` /?& ```](#cmd--105)
-[``` /?` ```](#cmd--106)
-[``` /?' ```](#cmd--107)
-[``` /?* ```](#cmd--108)
-[``` /?^ ```](#cmd--109)
-[``` /?$ ```](#cmd--110)
-[``` /# ```](#cmd--111)
-[``` /#^ ```](#cmd--112)
+[``` /? ```](#cmd--106)
+[``` /?& ```](#cmd--107)
+[``` /?` ```](#cmd--108)
+[``` /?' ```](#cmd--109)
+[``` /?* ```](#cmd--110)
+[``` /?^ ```](#cmd--111)
+[``` /?$ ```](#cmd--112)
+[``` /# ```](#cmd--113)
+[``` /#^ ```](#cmd--114)
 [``` map ```](#cmd-map)
 [``` tap ```](#cmd-tap)
 [``` mapf ```](#cmd-mapf)
@@ -288,10 +294,10 @@
 [``` foldr~ ```](#cmd-foldr-1)
 [``` scan ```](#cmd-scan)
 [``` scanR ```](#cmd-scanr)
-[``` +/ ```](#cmd--113)
-[``` */ ```](#cmd--114)
-[``` &/ ```](#cmd--115)
-[``` |/ ```](#cmd--116)
+[``` +/ ```](#cmd--115)
+[``` */ ```](#cmd--116)
+[``` &/ ```](#cmd--117)
+[``` |/ ```](#cmd--118)
 [``` walk ```](#cmd-walk)
 [``` fltr ```](#cmd-fltr)
 [``` any ```](#cmd-any)
@@ -314,17 +320,17 @@
 [``` diff ```](#cmd-diff)
 [``` ~_ ```](#cmd-_-6)
 [``` ~_! ```](#cmd-_-7)
-[``` ~$ ```](#cmd--117)
-[``` ~|> ```](#cmd--118)
-[``` ~|| ```](#cmd--119)
-[``` ~||> ```](#cmd--120)
-[``` ~// ```](#cmd--121)
-[``` ~>> ```](#cmd--122)
-[``` ~< ```](#cmd--123)
-[``` ~: ```](#cmd--124)
-[``` ~:& ```](#cmd--125)
+[``` ~$ ```](#cmd--119)
+[``` ~|> ```](#cmd--120)
+[``` ~|| ```](#cmd--121)
+[``` ~||> ```](#cmd--122)
+[``` ~// ```](#cmd--123)
+[``` ~>> ```](#cmd--124)
+[``` ~< ```](#cmd--125)
+[``` ~: ```](#cmd--126)
+[``` ~:& ```](#cmd--127)
 [``` ~$_ ```](#cmd-_-8)
-[``` ~% ```](#cmd--126)
+[``` ~% ```](#cmd--128)
 [``` sleep ```](#cmd-sleep)
 
 
@@ -1054,21 +1060,39 @@ Stack: ``` a* (b >TF) f -> _* ```
 [``` # ```](#cmd--18)s `f` if `b` is truthy.
 
 
-# CMD: [``` |# ```](#cmd--25)
+# CMD: [``` &&# ```](#cmd--25)
+
+Stack: ``` a* (b >TF) f -> _* ```
+
+Non-destructive [``` &# ```](#cmd--24);
+executes `f` on `b` if `b` is truthy,
+otherwise keeps `b` on stack.
+
+
+# CMD: [``` |# ```](#cmd--26)
 
 Stack: ``` a* (b >TF) f -> _* ```
 
 [``` # ```](#cmd--18)s `f` if `b` is falsy.
 
 
-# CMD: [``` ?# ```](#cmd--26)
+# CMD: [``` ||# ```](#cmd--27)
+
+Stack: ``` a* (b >TF) f -> _* ```
+
+Non-destructive [``` |# ```](#cmd--26);
+executes `f` on `b` if `b` is falsy,
+otherwise keeps `b` on stack.
+
+
+# CMD: [``` ?# ```](#cmd--28)
 
 Stack: ``` a* (b >TF) f g -> _* ```
 
 [``` # ```](#cmd--18)s `f` if `b` is truthy; else [``` # ```](#cmd--18)s `g`.
 
 
-# CMD: [``` ??# ```](#cmd--27)
+# CMD: [``` ??# ```](#cmd--29)
 
 Stack: ``` a* (b >MAP) -> _* ```
 
@@ -1077,14 +1101,14 @@ For each pair: if the [``` Q ```](#cmd-q-1) of the key is truthy,
 then [``` # ```](#cmd--18)s the value and short-circuits.
 
 
-# CMD: [``` *# ```](#cmd--28)
+# CMD: [``` *# ```](#cmd--30)
 
 Stack: ``` a* f (n >NUM) -> _* ```
 
 [``` # ```](#cmd--18)s `f` `n` times.
 
 
-# CMD: [``` !# ```](#cmd--29)
+# CMD: [``` !# ```](#cmd--31)
 
 Stack: ``` a* f g -> _* ```
 
@@ -1105,14 +1129,14 @@ Stack: ``` f' -> TASK' ```
 [``` Q ```](#cmd-q-1)s `f` asynchronously, returning a future.
 
 
-# CMD: [``` >! ```](#cmd--30)
+# CMD: [``` >! ```](#cmd--32)
 
 Stack: ``` (e ERR) -> ```
 
 Throws `e`.
 
 
-# CMD: [``` ' ```](#cmd--31)
+# CMD: [``` ' ```](#cmd--33)
 
 Stack: ``` (a >ARR) f -> ARR ```
 
@@ -1169,14 +1193,14 @@ Stack: ``` (a >NUM)' -> NUM' ```
 Rounds `a` towards -∞.
 
 
-# CMD: [``` |~ ```](#cmd--32)
+# CMD: [``` |~ ```](#cmd--34)
 
 Stack: ``` (a >NUM)' -> NUM' ```
 
 Rounds `a` to nearest integer.
 
 
-# CMD: [``` |^ ```](#cmd--33)
+# CMD: [``` |^ ```](#cmd--35)
 
 Stack: ``` (a >NUM)' -> NUM' ```
 
@@ -1264,49 +1288,49 @@ Stack: ``` a -> _ ```
 Reverses `a`.
 
 
-# CMD: [``` + ```](#cmd--34)
+# CMD: [``` + ```](#cmd--36)
 
 Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
 
 `a + b`
 
 
-# CMD: [``` ++ ```](#cmd--35)
+# CMD: [``` ++ ```](#cmd--37)
 
 Stack: ``` (a >STR)' (b >STR)' -> STR' ```
 
-Atomic [``` +` ```](#cmd--36).
+Atomic [``` +` ```](#cmd--38).
 
 
-# CMD: [``` +` ```](#cmd--36)
+# CMD: [``` +` ```](#cmd--38)
 
 Stack: ``` a b -> _ ```
 
 Concatenates `a` and `b`.
 
 
-# CMD: [``` <+ ```](#cmd--37)
+# CMD: [``` <+ ```](#cmd--39)
 
 Stack: ``` a (b _[_*]) -> _[a, b*] ```
 
 Prepends `a` to `b`.
 
 
-# CMD: [``` +> ```](#cmd--38)
+# CMD: [``` +> ```](#cmd--40)
 
 Stack: ``` (a _[_*]) b -> _[a*, b] ```
 
 Appends `b` to `a`.
 
 
-# CMD: [``` +< ```](#cmd--39)
+# CMD: [``` +< ```](#cmd--41)
 
 Stack: ``` _[a, b*] -> a _[b*] ```
 
 Uncons; push first item and rest of `a`.
 
 
-# CMD: [``` >+ ```](#cmd--40)
+# CMD: [``` >+ ```](#cmd--42)
 
 Stack: ``` a -> _[_*] _ ```
 
@@ -1343,21 +1367,21 @@ If `a` is `MAP`, then removal is performed on keys instead of values.
 ```
 
 
-# CMD: [``` * ```](#cmd--41)
+# CMD: [``` * ```](#cmd--43)
 
 Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
 
 `a * b`
 
 
-# CMD: [``` ** ```](#cmd--42)
+# CMD: [``` ** ```](#cmd--44)
 
 Stack: ``` (a >STR)' (b >NUM)' -> STR' ```
 
-Atomic [``` *` ```](#cmd--43).
+Atomic [``` *` ```](#cmd--45).
 
 
-# CMD: [``` *` ```](#cmd--43)
+# CMD: [``` *` ```](#cmd--45)
 
 Stack: ``` a b -> _ ```
 
@@ -1373,28 +1397,28 @@ If `b` is iterable, then `a` and `b` are recursively zipped together and replica
 ```
 
 
-# CMD: [``` / ```](#cmd--44)
+# CMD: [``` / ```](#cmd--46)
 
 Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
 
 `a / b`. Throws error if `b` is 0.
 
 
-# CMD: [``` /~ ```](#cmd--45)
+# CMD: [``` /~ ```](#cmd--47)
 
 Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
 
-Integer [``` / ```](#cmd--44).
+Integer [``` / ```](#cmd--46).
 
 
-# CMD: [``` // ```](#cmd--46)
+# CMD: [``` // ```](#cmd--48)
 
 Stack: ``` (a >STR)' (b >NUM)' -> SEQ[STR*]' ```
 
-Atomic [``` /` ```](#cmd--47).
+Atomic [``` /` ```](#cmd--49).
 
 
-# CMD: [``` /` ```](#cmd--47)
+# CMD: [``` /` ```](#cmd--49)
 
 Stack: ``` a (b >NUM)' -> SEQ ```
 
@@ -1405,28 +1429,28 @@ Stack: ``` a (b >NUM)' -> SEQ ```
 ```
 
 
-# CMD: [``` % ```](#cmd--48)
+# CMD: [``` % ```](#cmd--50)
 
 Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
 
 `a (mod b)`
 
 
-# CMD: [``` /% ```](#cmd--49)
+# CMD: [``` /% ```](#cmd--51)
 
 Stack: ``` (a >NUM)' (b >NUM)' -> NUM' NUM' ```
 
-Results of [``` /~ ```](#cmd--45) and [``` % ```](#cmd--48) on `a` and `b`.
+Results of [``` /~ ```](#cmd--47) and [``` % ```](#cmd--50) on `a` and `b`.
 
 
-# CMD: [``` %% ```](#cmd--50)
+# CMD: [``` %% ```](#cmd--52)
 
 Stack: ``` (a >STR)' (b >NUM)' -> SEQ[STR*]' ```
 
-Atomic [``` %` ```](#cmd--51).
+Atomic [``` %` ```](#cmd--53).
 
 
-# CMD: [``` %` ```](#cmd--51)
+# CMD: [``` %` ```](#cmd--53)
 
 Stack: ``` a (b >NUM)' -> SEQ ```
 
@@ -1437,28 +1461,28 @@ Stack: ``` a (b >NUM)' -> SEQ ```
 ```
 
 
-# CMD: [``` ^ ```](#cmd--52)
+# CMD: [``` ^ ```](#cmd--54)
 
 Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
 
 `a ^ b`. Throws error if result would be a complex number.
 
 
-# CMD: [``` ^~ ```](#cmd--53)
+# CMD: [``` ^~ ```](#cmd--55)
 
 Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
 
-[``` ^ ```](#cmd--52) but `b` is coerced to `int`.
+[``` ^ ```](#cmd--54) but `b` is coerced to `int`.
 
 
-# CMD: [``` ^^ ```](#cmd--54)
+# CMD: [``` ^^ ```](#cmd--56)
 
 Stack: ``` (a >STR)' (b >NUM)' -> SEQ[STR*]' ```
 
-Atomic [``` ^` ```](#cmd--55).
+Atomic [``` ^` ```](#cmd--57).
 
 
-# CMD: [``` ^` ```](#cmd--55)
+# CMD: [``` ^` ```](#cmd--57)
 
 Stack: ``` a (n >NUM)' -> SEQ' ```
 
@@ -1613,203 +1637,203 @@ Prime-factorizes `a` into pairs of prime `y` and frequency `z`.
 ```
 
 
-# CMD: [``` ! ```](#cmd--56)
+# CMD: [``` ! ```](#cmd--58)
 
 Stack: ``` (a >TF)' -> TF' ```
 
-Atomic [``` !` ```](#cmd--57).
+Atomic [``` !` ```](#cmd--59).
 
 
-# CMD: [``` !` ```](#cmd--57)
+# CMD: [``` !` ```](#cmd--59)
 
 Stack: ``` (a >TF) -> TF ```
 
 Logical NOT.
 
 
-# CMD: [``` & ```](#cmd--58)
+# CMD: [``` & ```](#cmd--60)
 
 Stack: ``` a' b' -> (a | b)' ```
 
-Atomic [``` &` ```](#cmd--60).
+Atomic [``` &` ```](#cmd--62).
 
 
-# CMD: [``` && ```](#cmd--59)
+# CMD: [``` && ```](#cmd--61)
 
 Stack: ``` (a >TF)' (b >TF)' -> TF' ```
 
-Atomic [``` &&` ```](#cmd--61).
+Atomic [``` &&` ```](#cmd--63).
 
 
-# CMD: [``` &` ```](#cmd--60)
+# CMD: [``` &` ```](#cmd--62)
 
 Stack: ``` a b -> a | b ```
 
 Minimum of `a` and `b`.
 
 
-# CMD: [``` &&` ```](#cmd--61)
+# CMD: [``` &&` ```](#cmd--63)
 
 Stack: ``` (a >TF) (b >TF) -> TF ```
 
 Logical AND of `a` and `b`.
 
 
-# CMD: [``` | ```](#cmd--62)
+# CMD: [``` | ```](#cmd--64)
 
 Stack: ``` a' b' -> (a | b)' ```
 
-Atomic [``` |` ```](#cmd--64).
+Atomic [``` |` ```](#cmd--66).
 
 
-# CMD: [``` || ```](#cmd--63)
+# CMD: [``` || ```](#cmd--65)
 
 Stack: ``` (a >TF)' (b >TF)' -> TF' ```
 
-Atomic [``` ||` ```](#cmd--65).
+Atomic [``` ||` ```](#cmd--67).
 
 
-# CMD: [``` |` ```](#cmd--64)
+# CMD: [``` |` ```](#cmd--66)
 
 Stack: ``` a b -> a | b ```
 
 Maximum of `a` and `b`.
 
 
-# CMD: [``` ||` ```](#cmd--65)
+# CMD: [``` ||` ```](#cmd--67)
 
 Stack: ``` (a >TF) (b >TF) -> TF ```
 
 Logical OR of `a` and `b`.
 
 
-# CMD: [``` <=> ```](#cmd--66)
+# CMD: [``` <=> ```](#cmd--68)
 
 Stack: ``` a' b' -> (-1 | 0 | 1)' ```
 
-Atomic [``` <=>` ```](#cmd--67).
+Atomic [``` <=>` ```](#cmd--69).
 
 
-# CMD: [``` <=>` ```](#cmd--67)
+# CMD: [``` <=>` ```](#cmd--69)
 
 Stack: ``` a b -> -1 | 0 | 1 ```
 
 Comparison (-1, 0, or 1 depending on whether `a` is less than, equal to, or greater than `b`).
 
 
-# CMD: [``` = ```](#cmd--68)
+# CMD: [``` = ```](#cmd--70)
 
 Stack: ``` a' b' -> TF' ```
 
-Atomic [``` =` ```](#cmd--69).
+Atomic [``` =` ```](#cmd--71).
 
 
-# CMD: [``` =` ```](#cmd--69)
+# CMD: [``` =` ```](#cmd--71)
 
 Stack: ``` a b -> TF ```
 
 Whether `a` loosely equals `b`.
 
 
-# CMD: [``` == ```](#cmd--70)
+# CMD: [``` == ```](#cmd--72)
 
 Stack: ``` a' b' -> TF' ```
 
-Atomic [``` ==` ```](#cmd--71).
+Atomic [``` ==` ```](#cmd--73).
 
 
-# CMD: [``` ==` ```](#cmd--71)
+# CMD: [``` ==` ```](#cmd--73)
 
 Stack: ``` a b -> TF ```
 
 Whether `a` strictly equals `b`.
 
 
-# CMD: [``` != ```](#cmd--72)
+# CMD: [``` != ```](#cmd--74)
 
 Stack: ``` a' b' -> TF' ```
 
-Atomic [``` !=` ```](#cmd--73).
+Atomic [``` !=` ```](#cmd--75).
 
 
-# CMD: [``` !=` ```](#cmd--73)
+# CMD: [``` !=` ```](#cmd--75)
 
 Stack: ``` a b -> TF ```
 
 Whether `a` does not loosely equal `b`.
 
 
-# CMD: [``` !== ```](#cmd--74)
+# CMD: [``` !== ```](#cmd--76)
 
 Stack: ``` a' b' -> TF' ```
 
-Atomic [``` !=` ```](#cmd--73).
+Atomic [``` !=` ```](#cmd--75).
 
 
-# CMD: [``` !==` ```](#cmd--75)
+# CMD: [``` !==` ```](#cmd--77)
 
 Stack: ``` a b -> TF ```
 
 Whether `a` does not loosely equal `b`.
 
 
-# CMD: [``` < ```](#cmd--76)
+# CMD: [``` < ```](#cmd--78)
 
 Stack: ``` a' b' -> TF' ```
 
-Atomic [``` <` ```](#cmd--77).
+Atomic [``` <` ```](#cmd--79).
 
 
-# CMD: [``` <` ```](#cmd--77)
+# CMD: [``` <` ```](#cmd--79)
 
 Stack: ``` a b -> TF ```
 
 Whether `a` is less than `b`.
 
 
-# CMD: [``` > ```](#cmd--78)
+# CMD: [``` > ```](#cmd--80)
 
 Stack: ``` a' b' -> TF' ```
 
-Atomic [``` >` ```](#cmd--79).
+Atomic [``` >` ```](#cmd--81).
 
 
-# CMD: [``` >` ```](#cmd--79)
+# CMD: [``` >` ```](#cmd--81)
 
 Stack: ``` a b -> TF ```
 
 Whether `a` is greater than `b`.
 
 
-# CMD: [``` <= ```](#cmd--80)
+# CMD: [``` <= ```](#cmd--82)
 
 Stack: ``` a' b' -> TF' ```
 
-Atomic [``` <=` ```](#cmd--81).
+Atomic [``` <=` ```](#cmd--83).
 
 
-# CMD: [``` <=` ```](#cmd--81)
+# CMD: [``` <=` ```](#cmd--83)
 
 Stack: ``` a b -> TF ```
 
 Whether `a` is less than or equal to `b`.
 
 
-# CMD: [``` >= ```](#cmd--82)
+# CMD: [``` >= ```](#cmd--84)
 
 Stack: ``` a' b' -> TF' ```
 
-Atomic [``` >=` ```](#cmd--83).
+Atomic [``` >=` ```](#cmd--85).
 
 
-# CMD: [``` >=` ```](#cmd--83)
+# CMD: [``` >=` ```](#cmd--85)
 
 Stack: ``` a b -> TF ```
 
 Whether `a` is greater than or equal to `b`.
 
 
-# CMD: [``` : ```](#cmd--84)
+# CMD: [``` : ```](#cmd--86)
 
 Stack: ``` a i' -> (a._ | UN)' ```
 
@@ -1823,67 +1847,67 @@ Stack: ``` a -> a._ ```
 Value at random index in `a`.
 
 
-# CMD: [``` :` ```](#cmd--85)
+# CMD: [``` :` ```](#cmd--87)
 
 Stack: ``` a i -> a._ | UN ```
 
 Value at index `i` in `a`.
 
 
-# CMD: [``` :* ```](#cmd--86)
+# CMD: [``` :* ```](#cmd--88)
 
 Stack: ``` a (i >MAP) -> x ```
 
-[``` :` ```](#cmd--85) with `i` mapped over `a`.
+[``` :` ```](#cmd--87) with `i` mapped over `a`.
 
 
-# CMD: [``` :/ ```](#cmd--87)
+# CMD: [``` :/ ```](#cmd--89)
 
 Stack: ``` a b (i >SEQ) -> x ```
 
-[``` :` ```](#cmd--85) with `i` folded over `a`.
+[``` :` ```](#cmd--87) with `i` folded over `a`.
 
 
-# CMD: [``` := ```](#cmd--88)
+# CMD: [``` := ```](#cmd--90)
 
 Stack: ``` a b i -> x ```
 
 Sets value at index `i` in `a` to `b`.
 
 
-# CMD: [``` :*= ```](#cmd--89)
+# CMD: [``` :*= ```](#cmd--91)
 
 Stack: ``` a (m >MAP) -> x ```
 
-[``` := ```](#cmd--88) with `i` mapped over `a`.
+[``` := ```](#cmd--90) with `i` mapped over `a`.
 
 
-# CMD: [``` :/= ```](#cmd--90)
+# CMD: [``` :/= ```](#cmd--92)
 
 Stack: ``` a b (i >SEQ) -> x ```
 
-[``` := ```](#cmd--88) with `i` folded over `a`.
+[``` := ```](#cmd--90) with `i` folded over `a`.
 
 
-# CMD: [``` :% ```](#cmd--91)
+# CMD: [``` :% ```](#cmd--93)
 
 Stack: ``` a (f >FN) i -> x ```
 
 Modifies value at index `i` using `f`.
 
 
-# CMD: [``` :*% ```](#cmd--92)
+# CMD: [``` :*% ```](#cmd--94)
 
 Stack: ``` a (m >MAP[(_ => (_ >FN))*]) -> x ```
 
-[``` :% ```](#cmd--91) with `i` mapped over `a`.
+[``` :% ```](#cmd--93) with `i` mapped over `a`.
 
 
-# CMD: [``` :/% ```](#cmd--93)
+# CMD: [``` :/% ```](#cmd--95)
 
 Stack: ``` a (f >FN) (i >SEQ) -> x ```
 
-[``` :% ```](#cmd--91) with `i` folded over `a`.
+[``` :% ```](#cmd--93) with `i` folded over `a`.
 
 
 # CMD: [``` :- ```](#cmd---3)
@@ -1893,14 +1917,14 @@ Stack: ``` a i -> x ```
 Removes index `i` from `a`.
 
 
-# CMD: [``` :? ```](#cmd--94)
+# CMD: [``` :? ```](#cmd--96)
 
 Stack: ``` a b' -> TF' ```
 
 Whether `a` has atomic `b`.
 
 
-# CMD: [``` :?` ```](#cmd--95)
+# CMD: [``` :?` ```](#cmd--97)
 
 Stack: ``` a b -> TF ```
 
@@ -1915,35 +1939,65 @@ Stack: ``` a -> NUM ```
 Length of `a`.
 
 
-# CMD: [``` , ```](#cmd--96)
+# CMD: [``` shape ```](#cmd-shape)
+
+Stack: ``` a -> ARR[NUM] ```
+
+Shape of `a`, i.e. [``` len ```](#cmd-len) of each dimension of `a`.
+Determined by first element of each dimension.
+
+
+# CMD: [``` shape^ ```](#cmd-shape-1)
+
+Stack: ``` a -> ARR[NUM] ```
+
+[``` shape ```](#cmd-shape) but recursively maximizes lengths and depth
+instead of just using the first element.
+
+
+# CMD: [``` rank ```](#cmd-rank)
+
+Stack: ``` a -> NUM ```
+
+[``` len ```](#cmd-len) of [``` shape ```](#cmd-shape) of `a`.
+
+
+# CMD: [``` rank^ ```](#cmd-rank-1)
+
+Stack: ``` a -> NUM ```
+
+[``` len ```](#cmd-len) of [``` shape^ ```](#cmd-shape-1) of `a`.
+
+
+# CMD: [``` , ```](#cmd--98)
 
 Stack: ``` a b -> ARR[a b] ```
 
 Pairs `a` and `b` in an `ARR`.
 
 
-# CMD: [``` ,, ```](#cmd--97)
+# CMD: [``` ,, ```](#cmd--99)
 
 Stack: ``` a -> ARR[a] ```
 
 Wraps `a` in an `ARR`.
 
 
-# CMD: [``` ,' ```](#cmd--98)
+# CMD: [``` ,' ```](#cmd--100)
 
 Stack: ``` a' b' -> ARR[a b]' ```
 
-Vectorized [``` , ```](#cmd--96).
+Vectorized [``` , ```](#cmd--98).
 
 
-# CMD: [``` ,,' ```](#cmd--99)
+# CMD: [``` ,,' ```](#cmd--101)
 
 Stack: ``` a' -> ARR[a]' ```
 
-Vectorized [``` ,, ```](#cmd--97).
+Vectorized [``` ,, ```](#cmd--99).
 
 
-# CMD: [``` ,` ```](#cmd--100)
+# CMD: [``` ,` ```](#cmd--102)
 
 Stack: ``` a* -> a ```
 
@@ -2210,7 +2264,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [8 6 4 5 2 9 1 7 0 3]
+-> [6 1 5 3 4 2 9 8 7 0]
 ```
 
 
@@ -2254,7 +2308,7 @@ Stack: ``` a[_*] -> SEQ' ```
 Cartesian product of iterable-of-iterables `a` to `n`.
 ```
 ["abc" "def" "ghi"] Q* >A
--> [[…] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […] […]]
+-> ["adg" "adh" "adi" "aeg" "aeh" "aei" "afg" "afh" "afi" "bdg" "bdh" "bdi" "beg" "beh" "bei" "bfg" "bfh" "bfi" "cdg" "cdh" "cdi" "ceg" "ceh" "cei" "cfg" "cfh" "cfi"]
 ```
 
 
@@ -2263,6 +2317,7 @@ Cartesian product of iterable-of-iterables `a` to `n`.
 Stack: ``` a[_*] -> _[_*] ```
 
 Transposes a collection of collections matrix-style.
+Safe for infinite lists.
 ```
 [[1 2 3][4 5 6][7 8 9]] tpose
 -> [[1 4 7] [2 5 8] [3 6 9]]
@@ -2373,14 +2428,14 @@ Converts iterable of codepoints to `STR`.
 ```
 
 
-# CMD: [``` <> ```](#cmd--101)
+# CMD: [``` <> ```](#cmd--103)
 
 Stack: ``` (a >STR)' (b >STR)' -> ARR' ```
 
 Splits `a` with `b`.
 
 
-# CMD: [``` <>: ```](#cmd--102)
+# CMD: [``` <>: ```](#cmd--104)
 
 Stack: ``` a (i >NUM) -> ARR[_ _] ```
 
@@ -2391,31 +2446,31 @@ Stack: ``` a (i >NUM) -> ARR[_ _] ```
 
 Stack: ``` (a >STR)' -> ARR' ```
 
-[``` <> ```](#cmd--101)s with empty string.
+[``` <> ```](#cmd--103)s with empty string.
 
 
 # CMD: [``` w<> ```](#cmd-w-1)
 
 Stack: ``` (a >STR)' -> ARR' ```
 
-[``` <> ```](#cmd--101)s with space.
+[``` <> ```](#cmd--103)s with space.
 
 
 # CMD: [``` n<> ```](#cmd-n-4)
 
 Stack: ``` (a >STR)' -> ARR' ```
 
-[``` <> ```](#cmd--101)s with newline.
+[``` <> ```](#cmd--103)s with newline.
 
 
 # CMD: [``` s<> ```](#cmd-s-2)
 
 Stack: ``` (a >STR)' -> ARR' ```
 
-[``` <> ```](#cmd--101)s on whitespace characters.
+[``` <> ```](#cmd--103)s on whitespace characters.
 
 
-# CMD: [``` >< ```](#cmd--103)
+# CMD: [``` >< ```](#cmd--105)
 
 Stack: ``` a (b >STR)' -> STR' ```
 
@@ -2426,21 +2481,21 @@ Joins `a` with `b`.
 
 Stack: ``` a -> STR' ```
 
-[``` >< ```](#cmd--103)s with empty string.
+[``` >< ```](#cmd--105)s with empty string.
 
 
 # CMD: [``` w>< ```](#cmd-w-2)
 
 Stack: ``` a -> STR' ```
 
-[``` >< ```](#cmd--103)s with space.
+[``` >< ```](#cmd--105)s with space.
 
 
 # CMD: [``` n>< ```](#cmd-n-5)
 
 Stack: ``` a -> STR' ```
 
-[``` >< ```](#cmd--103)s with newline.
+[``` >< ```](#cmd--105)s with newline.
 
 
 # CMD: [``` A>a ```](#cmd-aa)
@@ -2464,7 +2519,7 @@ Stack: ``` (a >STR)' -> STR' ```
 Converts `STR` to `Capitalized`.
 
 
-# CMD: [``` /? ```](#cmd--104)
+# CMD: [``` /? ```](#cmd--106)
 
 Stack: ``` (a >STR)' (r >STR)' -> SEQ[MAP]' ```
 
@@ -2478,56 +2533,56 @@ Each match returned is a `MAP` with the following keys:
 - ``` $ ```: `NUM` index of the match's end.
 
 
-# CMD: [``` /?& ```](#cmd--105)
+# CMD: [``` /?& ```](#cmd--107)
 
 Stack: ``` (a >STR)' (r >STR)' -> SEQ[STR]' ```
 
-[``` /? ```](#cmd--104) with only `&` keys.
+[``` /? ```](#cmd--106) with only `&` keys.
 
 
-# CMD: [``` /?` ```](#cmd--106)
-
-Stack: ``` (a >STR)' (r >STR)' -> SEQ[STR]' ```
-
-[``` /? ```](#cmd--104) with only `'` keys.
-
-
-# CMD: [``` /?' ```](#cmd--107)
+# CMD: [``` /?` ```](#cmd--108)
 
 Stack: ``` (a >STR)' (r >STR)' -> SEQ[STR]' ```
 
-[``` /? ```](#cmd--104) with only ``` ` ``` keys.
+[``` /? ```](#cmd--106) with only `'` keys.
 
 
-# CMD: [``` /?* ```](#cmd--108)
+# CMD: [``` /?' ```](#cmd--109)
+
+Stack: ``` (a >STR)' (r >STR)' -> SEQ[STR]' ```
+
+[``` /? ```](#cmd--106) with only ``` ` ``` keys.
+
+
+# CMD: [``` /?* ```](#cmd--110)
 
 Stack: ``` (a >STR)' (r >STR)' -> SEQ[ARR[MAP]]' ```
 
-[``` /? ```](#cmd--104) with only `*` keys.
+[``` /? ```](#cmd--106) with only `*` keys.
 
 
-# CMD: [``` /?^ ```](#cmd--109)
-
-Stack: ``` (a >STR)' (b >STR)' -> SEQ[NUM]' ```
-
-[``` /? ```](#cmd--104) with only `^` keys.
-
-
-# CMD: [``` /?$ ```](#cmd--110)
+# CMD: [``` /?^ ```](#cmd--111)
 
 Stack: ``` (a >STR)' (b >STR)' -> SEQ[NUM]' ```
 
-[``` /? ```](#cmd--104) with only `$` keys.
+[``` /? ```](#cmd--106) with only `^` keys.
 
 
-# CMD: [``` /# ```](#cmd--111)
+# CMD: [``` /?$ ```](#cmd--112)
+
+Stack: ``` (a >STR)' (b >STR)' -> SEQ[NUM]' ```
+
+[``` /? ```](#cmd--106) with only `$` keys.
+
+
+# CMD: [``` /# ```](#cmd--113)
 
 Stack: ``` (a >STR)' (r >STR)' (f: MAP -> >STR)' -> STR' ```
 
 Replace matches of regex `r` on `a` by applying each match `MAP` to `f`.
 
 
-# CMD: [``` /#^ ```](#cmd--112)
+# CMD: [``` /#^ ```](#cmd--114)
 
 Stack: ``` (a >STR)' (r >STR)' (s >STR)' -> STR' ```
 
@@ -2744,28 +2799,28 @@ Stack: ``` a b f' -> _' ```
 [``` scan ```](#cmd-scan) from the right.
 
 
-# CMD: [``` +/ ```](#cmd--113)
+# CMD: [``` +/ ```](#cmd--115)
 
 Stack: ``` a -> NUM ```
 
 Sum of `a`. Equivalent to `0 \+ rfold`.
 
 
-# CMD: [``` */ ```](#cmd--114)
+# CMD: [``` */ ```](#cmd--116)
 
 Stack: ``` a -> NUM ```
 
 Product of `a`. Equivalent to `1 \* rfold`.
 
 
-# CMD: [``` &/ ```](#cmd--115)
+# CMD: [``` &/ ```](#cmd--117)
 
 Stack: ``` a -> _ ```
 
 Minimum of `a`. Equivalent to ``` \&` fold~ ```.
 
 
-# CMD: [``` |/ ```](#cmd--116)
+# CMD: [``` |/ ```](#cmd--118)
 
 Stack: ``` a -> _ ```
 
@@ -2943,7 +2998,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [3 1 5 4 2]
+-> [3 5 2 4 1]
 ```
 
 
@@ -3067,67 +3122,67 @@ Stack: ``` (a >FUT[x])' -> TRY[x]' ```
 [``` ~_ ```](#cmd-_-6) with result wrapped in a `TRY`.
 
 
-# CMD: [``` ~$ ```](#cmd--117)
+# CMD: [``` ~$ ```](#cmd--119)
 
 Stack: ``` (a >FUT)' -> ```
 
 Cancels `a`.
 
 
-# CMD: [``` ~|> ```](#cmd--118)
+# CMD: [``` ~|> ```](#cmd--120)
 
 Stack: ``` a[>TASK*] -> TASK[_[_*]] ```
 
 Executes each `TASK` in `a` sequentially such that both effects and results are ordered.
 
 
-# CMD: [``` ~|| ```](#cmd--119)
+# CMD: [``` ~|| ```](#cmd--121)
 
 Stack: ``` a[>TASK*] -> TASK[_[_*]] ```
 
 Executes each `TASK` in `a` in parallel such that effects are unordered but results are ordered.
 
 
-# CMD: [``` ~||> ```](#cmd--120)
+# CMD: [``` ~||> ```](#cmd--122)
 
 Stack: ``` a[>TASK*] (n >NUM) -> TASK[_[_*]] ```
 
-[``` ~|| ```](#cmd--119) but with at most `n` concurrently running `TASK`s.
+[``` ~|| ```](#cmd--121) but with at most `n` concurrently running `TASK`s.
 
 
-# CMD: [``` ~// ```](#cmd--121)
+# CMD: [``` ~// ```](#cmd--123)
 
 Stack: ``` a[>TASK*] -> TASK[_[_*]] ```
 
-[``` ~|| ```](#cmd--119) but results are also unordered.
+[``` ~|| ```](#cmd--121) but results are also unordered.
 
 
-# CMD: [``` ~>> ```](#cmd--122)
+# CMD: [``` ~>> ```](#cmd--124)
 
 Stack: ``` a[>TASK*] -> TASK ```
 
 Races a collection of `TASK`s, returning the first to complete.
 
 
-# CMD: [``` ~< ```](#cmd--123)
+# CMD: [``` ~< ```](#cmd--125)
 
 Stack: ``` (a >TASK)' -> TASK' ```
 
 Ensures that `a` runs on a separate thread.
 
 
-# CMD: [``` ~: ```](#cmd--124)
+# CMD: [``` ~: ```](#cmd--126)
 
 Stack: ``` (a >TASK)' -> TASK' ```
 
 Ensures that `a` is memoized such that subsequent runs of the task return the same value.
 
 
-# CMD: [``` ~:& ```](#cmd--125)
+# CMD: [``` ~:& ```](#cmd--127)
 
 Stack: ``` (a >TASK)' -> TASK' ```
 
-[``` ~: ```](#cmd--124) but only if `a` completes successfully.
+[``` ~: ```](#cmd--126) but only if `a` completes successfully.
 
 
 # CMD: [``` ~$_ ```](#cmd-_-8)
@@ -3137,7 +3192,7 @@ Stack: ``` (a >TASK)' -> TASK' ```
 Ensures that `a` is uncancellable.
 
 
-# CMD: [``` ~% ```](#cmd--126)
+# CMD: [``` ~% ```](#cmd--128)
 
 Stack: ``` (a >TASK)' (n >NUM)' -> TASK' ```
 
