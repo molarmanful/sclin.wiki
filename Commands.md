@@ -191,6 +191,13 @@
 [``` <=` ```](#cmd--83)
 [``` >= ```](#cmd--84)
 [``` >=` ```](#cmd--85)
+[``` b~ ```](#cmd-b)
+[``` b& ```](#cmd-b-1)
+[``` b| ```](#cmd-b-2)
+[``` b^ ```](#cmd-b-3)
+[``` b<< ```](#cmd-b-4)
+[``` b>> ```](#cmd-b-5)
+[``` b>>> ```](#cmd-b-6)
 [``` : ```](#cmd--86)
 [``` :r ```](#cmd-r)
 [``` :` ```](#cmd--87)
@@ -1834,6 +1841,55 @@ Stack: ``` a b -> TF ```
 Whether `a` is greater than or equal to `b`.
 
 
+# CMD: [``` b~ ```](#cmd-b)
+
+Stack: ``` (a >NUM)' -> NUM' ```
+
+Bitwise NOT.
+
+
+# CMD: [``` b& ```](#cmd-b-1)
+
+Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
+
+Bitwise AND.
+
+
+# CMD: [``` b| ```](#cmd-b-2)
+
+Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
+
+Bitwise OR.
+
+
+# CMD: [``` b^ ```](#cmd-b-3)
+
+Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
+
+Bitwise XOR.
+
+
+# CMD: [``` b<< ```](#cmd-b-4)
+
+Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
+
+Bitwise LSHIFT.
+
+
+# CMD: [``` b>> ```](#cmd-b-5)
+
+Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
+
+Bitwise RSHIFT.
+
+
+# CMD: [``` b>>> ```](#cmd-b-6)
+
+Stack: ``` (a >NUM)' (b >NUM)' -> NUM' ```
+
+Bitwise unsigned RSHIFT.
+
+
 # CMD: [``` : ```](#cmd--86)
 
 Stack: ``` a i' -> (a._ | UN)' ```
@@ -2265,7 +2321,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [7 5 1 9 2 8 3 6 0 4]
+-> [8 6 5 2 4 9 1 0 7 3]
 ```
 
 
@@ -3010,7 +3066,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [3 2 5 4 1]
+-> [1 2 4 3 5]
 ```
 
 
