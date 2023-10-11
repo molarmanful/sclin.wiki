@@ -281,6 +281,7 @@
 [``` map ```](#cmd-map)
 [``` tap ```](#cmd-tap)
 [``` mapf ```](#cmd-mapf)
+[``` %map ```](#cmd-map-1)
 [``` zip ```](#cmd-zip)
 [``` zip~ ```](#cmd-zip-1)
 [``` tbl ```](#cmd-tbl)
@@ -2264,7 +2265,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [6 1 8 5 7 2 9 3 0 4]
+-> [7 5 1 9 2 8 3 6 0 4]
 ```
 
 
@@ -2634,6 +2635,17 @@ Stack: ``` a f' -> _' ```
 ```
 
 
+# CMD: [``` %map ```](#cmd-map-1)
+
+Stack: ``` a f' (n >NUM)' -> _' ```
+
+`n`-wise reduction of `f` over `a`.
+```
+[1 2 3 4] \+ 2%map
+-> [3 5 7]
+```
+
+
 # CMD: [``` zip ```](#cmd-zip)
 
 Stack: ``` a b (f: x y -> _)' -> _' ```
@@ -2998,7 +3010,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [1 2 3 4 5]
+-> [3 2 5 4 1]
 ```
 
 
