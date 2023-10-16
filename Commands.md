@@ -35,6 +35,7 @@
 [``` $rng ```](#cmd-rng)
 [``` $LINE ```](#cmd-line)
 [``` $FILE ```](#cmd-file)
+[``` $CWD ```](#cmd-cwd)
 [``` $W ```](#cmd-w)
 [``` $N ```](#cmd-n-2)
 [``` $P ```](#cmd-p)
@@ -488,7 +489,7 @@ Each line of `a` is [``` # ```](#cmd--18)ed, and the resulting top 2 stack items
 "b" 2
 "c" 3
 `
--> {"a"=>1 "b"=>2 "c"=>3}
+-> ["a"=>1 "b"=>2 "c"=>3]:
 ```
 
 
@@ -500,7 +501,7 @@ Converts `a` from JSON to `ANY`.
 ```
 g; js>
 {"a": 1, "b": 2, "c": [3, 4]}
--> {"b"=>2 "c"=>[3 4] "a"=>1}
+-> ["b"=>2 "c"=>[3 4] "a"=>1]:
 ```
 
 
@@ -611,6 +612,13 @@ Current line number of program execution.
 Stack: ``` -> STR ```
 
 Current file of program execution.
+
+
+# CMD: [``` $CWD ```](#cmd-cwd)
+
+Stack: ``` -> STR ```
+
+Current working directory of program execution.
 
 
 # CMD: [``` $W ```](#cmd-w)
@@ -1371,7 +1379,7 @@ If `a` is `MAP`, then removal is performed on keys instead of values.
 ```
 ```
 [0 1, 2 3, ]: 2-`
--> {0=>1}
+-> [0=>1]:
 ```
 
 
@@ -1641,7 +1649,7 @@ Stack: ``` (a >NUM)' -> MAP[(NUM => NUM)*] ```
 Prime-factorizes `a` into pairs of prime `y` and frequency `z`.
 ```
 340P/
--> {2=>2 5=>1 17=>1}
+-> [2=>2 5=>1 17=>1]:
 ```
 
 
@@ -2218,7 +2226,7 @@ Stack: ``` a -> MAP ```
 [``` >kv ```](#cmd-kv) and [``` >M ```](#cmd-m).
 ```
 ["a" "b" "c" "d"] =>kv
--> {0=>"a" 1=>"b" 2=>"c" 3=>"d"}
+-> [0=>"a" 1=>"b" 2=>"c" 3=>"d"]:
 ```
 
 
@@ -2321,7 +2329,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [6 1 7 0 9 3 8 2 5 4]
+-> [5 6 3 0 4 2 7 8 1 9]
 ```
 
 
@@ -2661,7 +2669,7 @@ where `x` is the element.
 ```
 ```
 [0 1, 2 3, 4 5, ]: ( over + ) map
--> {0=>1 2=>5 4=>9}
+-> [0=>1 2=>5 4=>9]:
 ```
 
 
@@ -2902,14 +2910,14 @@ Stack: ``` a f' -> _' ```
 A multi-purpose function for creating, modifying, and traversing nested structures.
 ```
 [[1 2] 3 4 [ "a" 5, "b" [6 7] , ]: ] ( dups f>o ) walk
--> [[1 2] 3 4 {"a"=>5 "b"=>[6 7]}]
-[[[1 2] 3 4 {"a"=>5 "b"=>[6 7]}]]
+-> [[1 2] 3 4 ["a"=>5 "b"=>[6 7]]:]
+[[[1 2] 3 4 ["a"=>5 "b"=>[6 7]]:]]
 [[1 2]]
 [1]
 [2]
 [3]
 [4]
-[{"a"=>5 "b"=>[6 7]}]
+[["a"=>5 "b"=>[6 7]]:]
 ["a" 5]
 ["b" [6 7]]
 [6]
@@ -2917,7 +2925,7 @@ A multi-purpose function for creating, modifying, and traversing nested structur
 ```
 ```
 [[1 2] 3 4 [ "a" 5, "b" [6 7] , ]: ] ( dup len 0> ( dup +` ) &# ) walk
--> [[1 2 1 2] 3 4 {"a"=>5 "b"=>[6 7 6 7]} [1 2 1 2] 3 4 {"a"=>5 "b"=>[6 7 6 7]}]
+-> [[1 2 1 2] 3 4 ["a"=>5 "b"=>[6 7 6 7]]: [1 2 1 2] 3 4 ["a"=>5 "b"=>[6 7 6 7]]:]
 ```
 
 
@@ -3066,7 +3074,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [1 5 4 2 3]
+-> [4 2 3 1 5]
 ```
 
 
@@ -3110,7 +3118,7 @@ Each result of `f` becomes a key in the resulting `MAP`.
 See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 "abc"^set >A \len group
--> {0=>[""] 2=>["ab" "ac" "bc"] 1=>["a" "b" "c"] 3=>["abc"]}
+-> [0=>[""] 2=>["ab" "ac" "bc"] 1=>["a" "b" "c"] 3=>["abc"]]:
 ```
 
 
