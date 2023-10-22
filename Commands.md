@@ -46,6 +46,7 @@
 [``` g; ```](#cmd-g-1)
 [``` g;; ```](#cmd-g-2)
 [``` n\ ```](#cmd-n-3)
+[``` $NOW ```](#cmd-now)
 [``` @$ ```](#cmd--9)
 [``` @$$ ```](#cmd--10)
 [``` @: ```](#cmd--11)
@@ -689,6 +690,13 @@ Previous line.
 Stack: ``` -> STR ```
 
 Newline character.
+
+
+# CMD: [``` $NOW ```](#cmd-now)
+
+Stack: ``` -> NUM ```
+
+Number of milliseconds since UNIX epoch (January 1, 1970 00:00:00 UTC).
 
 
 # CMD: [``` @$ ```](#cmd--9)
@@ -2329,7 +2337,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [6 1 3 9 2 7 0 4 8 5]
+-> [0 3 9 5 1 7 8 4 6 2]
 ```
 
 
@@ -3074,7 +3082,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [4 5 3 2 1]
+-> [1 5 4 2 3]
 ```
 
 
