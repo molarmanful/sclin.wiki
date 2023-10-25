@@ -36,9 +36,9 @@
 [``` $rng ```](#cmd-rng)
 [``` $LINE ```](#cmd-line)
 [``` $FILE ```](#cmd-file)
-[``` $PWD ```](#cmd-pwd)
-[``` $CWD ```](#cmd-cwd)
-[``` $~ ```](#cmd--10)
+[``` $PWD/ ```](#cmd-pwd)
+[``` $CWD/ ```](#cmd-cwd)
+[``` $~/ ```](#cmd--10)
 [``` $W ```](#cmd-w)
 [``` $N ```](#cmd-n-2)
 [``` $P ```](#cmd-p)
@@ -626,21 +626,21 @@ Stack: ``` -> STR ```
 Current file of program execution.
 
 
-# CMD: [``` $PWD ```](#cmd-pwd)
+# CMD: [``` $PWD/ ```](#cmd-pwd)
 
 Stack: ``` -> STR ```
 
 Current working directory at start of program execution.
 
 
-# CMD: [``` $CWD ```](#cmd-cwd)
+# CMD: [``` $CWD/ ```](#cmd-cwd)
 
 Stack: ``` -> STR ```
 
 Current working directory at current state in program execution.
 
 
-# CMD: [``` $~ ```](#cmd--10)
+# CMD: [``` $~/ ```](#cmd--10)
 
 Stack: ``` -> STR ```
 
@@ -2373,7 +2373,7 @@ Stack: ``` a -> _ ```
 Shuffles `a`.
 ```
 10O>a shuf
--> [6 5 7 9 4 2 0 1 3 8]
+-> [6 2 0 8 1 5 4 7 3 9]
 ```
 
 
@@ -3118,7 +3118,7 @@ See [``` map ```](#cmd-map) for the signature of `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [3 2 5 4 1]
+-> [2 3 4 5 1]
 ```
 
 
