@@ -253,6 +253,7 @@
 [``` itr ```](#cmd-itr)
 [``` ~itr ```](#cmd-itr-1)
 [``` fold_ ```](#cmd-fold_)
+[``` ~fold_ ```](#cmd-fold_-1)
 [``` >kv ```](#cmd-kv)
 [``` =>kv ```](#cmd-kv-1)
 [``` >k ```](#cmd-k)
@@ -273,6 +274,8 @@
 [``` ^set ```](#cmd-set)
 [``` Q* ```](#cmd-q-4)
 [``` tpose ```](#cmd-tpose)
+[``` raxes ```](#cmd-raxes)
+[``` paxes ```](#cmd-paxes)
 [``` pad ```](#cmd-pad)
 [``` padl ```](#cmd-padl)
 [``` padc ```](#cmd-padc)
@@ -380,11 +383,26 @@
 [``` ~+%@ ```](#cmd--136)
 [``` ~!? ```](#cmd--137)
 [``` ~!?_ ```](#cmd-_-10)
-[``` ~?end ```](#cmd-end-1)
-[``` ~?! ```](#cmd--138)
+[``` ~?[] ```](#cmd--138)
+[``` ~?!> ```](#cmd--139)
 [``` ~sleep ```](#cmd-sleep)
 [``` ~delay ```](#cmd-delay)
 [``` ~delay` ```](#cmd-delay-1)
+[``` ~/n ```](#cmd-n-6)
+[``` ~/% ```](#cmd--140)
+[``` ~/%n ```](#cmd-n-7)
+[``` ~/%< ```](#cmd--141)
+[``` ~/n` ```](#cmd-n-8)
+[``` ~>-< ```](#cmd---4)
+[``` ~>-^ ```](#cmd---5)
+[``` ~>-$ ```](#cmd---6)
+[``` ~>~- ```](#cmd---7)
+[``` ~^UN ```](#cmd-un-1)
+[``` ~^ERR ```](#cmd-err)
+[``` ~^BAK ```](#cmd-bak)
+[``` ~^NEW ```](#cmd-new)
+[``` ~^OLD ```](#cmd-old)
+[``` ~^CLR ```](#cmd-clr-1)
 
 
 # CMD: [``` type ```](#cmd-type)
@@ -2624,6 +2642,15 @@ Generation stops if `f` [``` Q ```](#cmd-q-1)ed to `a` results in an empty stack
 ```
 
 
+# CMD: [``` ~fold_ ```](#cmd-fold_-1)
+
+Stack:
+```a (f: b -> >TASK[ARR[_ _ | ]] ) -> OBS```
+
+`OBS`-specific [``` fold_ ```](#cmd-fold_).
+Note that unlike in [``` fold_ ```](#cmd-fold_), `f` should return an `ARR` which acts in place of the "stack".
+
+
 # CMD: [``` >kv ```](#cmd-kv)
 
 Stack:
@@ -2764,7 +2791,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [5 8 1 9 7 3 2 4 6 0]
+-> [2 7 4 5 0 1 3 6 9 8]
 ```
 
 
@@ -2831,6 +2858,22 @@ Safe for infinite lists.
 [[1 2][3 4 5][6]] tpose
 -> [[1 3 6] [2 4] [5]]
 ```
+
+
+# CMD: [``` raxes ```](#cmd-raxes)
+
+Stack:
+```a[_*] -> [_*]```
+
+Reverses axes of an N-dimensional collection.
+
+
+# CMD: [``` paxes ```](#cmd-paxes)
+
+Stack:
+```a[_*] (b >ARR[NUM*]) -> [_*]```
+
+Permute axes of an N-dimensional collection using `b`.
 
 
 # CMD: [``` pad ```](#cmd-pad)
@@ -3055,7 +3098,7 @@ Each match returned is a `MAP` with the following keys:
 - ``` & ```: Matched `STR`.
 - ``` ` ```: `STR` before the match.
 - ``` ' ```: `STR` after the match.
-- ``` * ```: `ARR[MAP]` of each capturing group matched.
+- ``` * ```: `ARR[MAP*]` of each capturing group matched.
 - ``` ^ ```: `NUM` index of the match's start.
 - ``` $ ```: `NUM` index of the match's end.
 
@@ -3087,7 +3130,7 @@ Stack:
 # CMD: [``` /?* ```](#cmd--114)
 
 Stack:
-```(a >STR)' (r >STR)' -> SEQ[ARR[MAP]]'```
+```(a >STR)' (r >STR)' -> SEQ[ARR[MAP*]]'```
 
 [``` /? ```](#cmd--110) with only `*` keys.
 
@@ -3695,7 +3738,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [4 3 1 2 5]
+-> [5 3 2 4 1]
 ```
 
 
@@ -3943,9 +3986,9 @@ Ensures that `a` is uncancellable.
 # CMD: [``` ~% ```](#cmd--132)
 
 Stack:
-```(a >TASK)' (n >NUM)' -> TASK'```
+```(a >TASK)' (ms >NUM)' -> TASK'```
 
-Ensures that `a` will error if not completed within `n` milliseconds.
+Ensures that `a` will error if not completed within `ms` milliseconds.
 
 
 # CMD: [``` ~%Q ```](#cmd-q-5)
@@ -3977,17 +4020,17 @@ Continually retries `a` until `f` is truthy.
 # CMD: [``` ~%@ ```](#cmd--135)
 
 Stack:
-```(n >NUM)' -> OBS'```
+```(ms >NUM)' -> OBS'```
 
-Creates an `OBS` that emits whole numbers at a fixed rate of `n` milliseconds.
+Creates an `OBS` that emits whole numbers at a fixed rate of `ms` milliseconds.
 
 
 # CMD: [``` ~+%@ ```](#cmd--136)
 
 Stack:
-```(n >NUM)' -> OBS'```
+```(ms >NUM)' -> OBS'```
 
-Creates an `OBS` that emits whole numbers with delays of `n` milliseconds.
+Creates an `OBS` that emits whole numbers with delays of `ms` milliseconds.
 
 
 # CMD: [``` ~!? ```](#cmd--137)
@@ -4006,38 +4049,45 @@ Stack:
 Unwraps a `TRY` inside `a`.
 
 
-# CMD: [``` ~?end ```](#cmd-end-1)
+# CMD: [``` ~?[] ```](#cmd--138)
 
 Stack:
-```(a >TASK) (f: (e (ERR | UN)) -> >TASK)' -> TASK'```
+```(a OBS) (f: x -> >OBS)' (g: y (e (TF | ERR)) -> >TASK)' -> OBS'```
+```(a >TASK) (f: x -> >TASK)' (g: y (e (TF | ERR)) -> >TASK)' -> TASK'```
 
-Schedules `f` to run when `a` completes.
+Defines usage handler `f` and finalizer `g` for `a`.
+Suited for safely using and cleaning up resources.
+
+`e` is:
+- `$T` on completion.
+- `ERR` on error.
+- `$F` on cancellation.
 
 
-# CMD: [``` ~?! ```](#cmd--138)
+# CMD: [``` ~?!> ```](#cmd--139)
 
 Stack:
 ```(a OBS) (f: (e ERR) -> >TASK)' -> OBS'```
 ```(a >TASK) (f: (e ERR) -> >TASK)' -> TASK'```
 
-Applies `f` - yielding the result - when `a` errors.
+Transforms `f` when `a` errors.
 
 
 # CMD: [``` ~sleep ```](#cmd-sleep)
 
 Stack:
-```(n >NUM)' -> TASK[n]'```
+```(ms >NUM)' -> TASK[ms]'```
 
-Creates an asynchronous `TASK` that completes after `n` milliseconds.
+Creates an asynchronous `TASK` that completes after `ms` milliseconds.
 
 
 # CMD: [``` ~delay ```](#cmd-delay)
 
 Stack:
-```(a OBS) (n >NUM)' -> OBS'```
+```(a OBS) (ms >NUM)' -> OBS'```
 ```(a >TASK) (n >NUM)' -> TASK'```
 
-Delays the `TASK` for `n` milliseconds.
+Delays the `TASK` for `ms` milliseconds.
 
 
 # CMD: [``` ~delay` ```](#cmd-delay-1)
@@ -4046,4 +4096,128 @@ Stack:
 ```(a >OBS) (b >OBS) -> OBS```
 
 Delays `a` until `b` either emits or completes.
+
+
+# CMD: [``` ~/n ```](#cmd-n-6)
+
+Stack:
+```(a >OBS) (n >NUM)' -> OBS'```
+
+Buffers up to `n` elements when downstream is busy.
+Back-pressures when buffer reaches `n`.
+
+
+# CMD: [``` ~/% ```](#cmd--140)
+
+Stack:
+```(a >OBS) (ms >NUM)' -> OBS'```
+
+Buffers elements within `ms`-millisecond timespans.
+
+
+# CMD: [``` ~/%n ```](#cmd-n-7)
+
+Stack:
+```(a >OBS) (ms >NUM)' (n >NUM)' -> OBS'```
+
+Combines [``` ~/% ```](#cmd--140) and [``` ~/n ```](#cmd-n-6).
+Force-emits instead of back-pressuring when buffer reaches `n`.
+
+
+# CMD: [``` ~/%< ```](#cmd--141)
+
+Stack:
+```(a >OBS) (ms >NUM)' (n >NUM)' (f: x -> >NUM)' -> OBS'```
+
+[``` ~/%< ```](#cmd--141) but with back-pressure instead of force-emitting.
+Also uses `f` to determine weight of each element.
+
+
+# CMD: [``` ~/n` ```](#cmd-n-8)
+
+Stack:
+```(a >OBS) (b >OBS) (n >NUM)' -> OBS'```
+
+Buffers `a` until `b` emits.
+Back-pressures when buffer reaches `n`.
+
+
+# CMD: [``` ~>-< ```](#cmd---4)
+
+Stack:
+```(a >OBS) (ms >NUM)' (n >NUM)' -> OBS[ARR]'```
+
+Limits `a` to `n` emissions every `ms` milliseconds.
+
+
+# CMD: [``` ~>-^ ```](#cmd---5)
+
+Stack:
+```(a >OBS) (ms >NUM)' -> OBS[ARR]'```
+
+Keeps the first emission of `a` per `ms`-millisecond timespan.
+
+
+# CMD: [``` ~>-$ ```](#cmd---6)
+
+Stack:
+```(a >OBS) (ms >NUM)' -> OBS[ARR]'```
+
+Keeps the last emission of `a` per `ms`-millisecond timespan.
+
+
+# CMD: [``` ~>~- ```](#cmd---7)
+
+Stack:
+```(a >OBS) (ms >NUM)' -> OBS'```
+
+Debounces `a` such that emissions only occur after `ms` milliseconds without emission.
+
+
+# CMD: [``` ~^UN ```](#cmd-un-1)
+
+Stack:
+```-> OSTRAT```
+
+Specifies that the buffer is unbounded. May exhaust system memory with fast data sources.
+
+
+# CMD: [``` ~^ERR ```](#cmd-err)
+
+Stack:
+```(n >NUM)' -> OSTRAT```
+
+Specifies that when the buffer reaches `n`, subscription is canceled with an error.
+
+
+# CMD: [``` ~^BAK ```](#cmd-bak)
+
+Stack:
+```(n >NUM)' -> OSTRAT```
+
+Specifies that when the buffer reaches `n`, back-pressure is applied.
+
+
+# CMD: [``` ~^NEW ```](#cmd-new)
+
+Stack:
+```(n >NUM)' -> OSTRAT```
+
+Specifies that when the buffer reaches `n`, new elements are dropped.
+
+
+# CMD: [``` ~^OLD ```](#cmd-old)
+
+Stack:
+```(n >NUM)' -> OSTRAT```
+
+Specifies that when the buffer reaches `n`, old elements are dropped.
+
+
+# CMD: [``` ~^CLR ```](#cmd-clr-1)
+
+Stack:
+```(n >NUM)' -> OSTRAT```
+
+Specifies that when the buffer reaches `n`, buffer is cleared.
 
