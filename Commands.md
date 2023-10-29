@@ -2791,7 +2791,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [2 7 4 5 0 1 3 6 9 8]
+-> [6 0 1 8 9 5 7 2 3 4]
 ```
 
 
@@ -3354,7 +3354,6 @@ Stack:
 ```a (f: x -> _)' (n >NUM)' -> _'```
 
 [``` map ```](#cmd-map) at depth `n`.
-
 - If `n > 0`, then depth is calculated outer-to-inner.
 - If `n = 0`, then behavior is identical to [``` rmap ```](#cmd-rmap).
 - If `n < 0`, then depth is calculated inner-to-outer.
@@ -3738,7 +3737,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [5 3 2 4 1]
+-> [5 4 1 2 3]
 ```
 
 
@@ -4129,7 +4128,7 @@ Force-emits instead of back-pressuring when buffer reaches `n`.
 Stack:
 ```(a >OBS) (ms >NUM)' (n >NUM)' (f: x -> >NUM)' -> OBS'```
 
-[``` ~/%< ```](#cmd--141) but with back-pressure instead of force-emitting.
+[``` ~/%n ```](#cmd-n-7) but with back-pressure instead of force-emitting.
 Also uses `f` to determine weight of each element.
 
 
