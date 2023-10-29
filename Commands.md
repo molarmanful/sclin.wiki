@@ -311,6 +311,7 @@
 [``` ~map|| ```](#cmd-map-2)
 [``` ~map||> ```](#cmd-map-3)
 [``` tap ```](#cmd-tap)
+[``` each ```](#cmd-each)
 [``` mapf ```](#cmd-mapf)
 [``` ~mapf ```](#cmd-mapf-1)
 [``` ~mapf~ ```](#cmd-mapf-2)
@@ -2791,7 +2792,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [6 0 1 8 9 5 7 2 3 4]
+-> [9 7 4 2 0 3 1 6 8 5]
 ```
 
 
@@ -3211,10 +3212,28 @@ Stack:
 # CMD: [``` tap ```](#cmd-tap)
 
 Stack:
-```a (f: k v -> _*)' -> a'```
-```a (f: x -> _*)' -> a'```
+```a (f: k v -> )' -> a'```
+```a (f: x -> )' -> a'```
 
 [``` map ```](#cmd-map) but `a` is preserved (i.e. leaving only side effects of `f`).
+```
+[1 2 3 4] ( 1+ n>o ) tap
+-> [1 2 3 4]
+2
+3
+4
+5
+```
+
+
+# CMD: [``` each ```](#cmd-each)
+
+Stack:
+```(a MAP) (f: k v -> )' -> UN'```
+```(a OBS) (f: x -> )' -> FUT[UN]'```
+```a (f: x -> )' -> UN'```
+
+[``` tap ```](#cmd-tap) that forces computation of `a` (e.g. with `SEQ` or `OBS`).
 ```
 [1 2 3 4] ( 1+ n>o ) tap
 -> [1 2 3 4]
@@ -3737,7 +3756,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [5 4 1 2 3]
+-> [1 2 3 4 5]
 ```
 
 
