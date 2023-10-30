@@ -580,7 +580,8 @@ Stack:
 ```(a >STR)' -> MAP```
 
 [``` >M ```](#cmd-m) using a multiline string.
-Each line of `a` is [``` # ```](#cmd--21)ed, and the resulting top 2 stack items form each key-value pair.
+Each line of `a` is [``` # ```](#cmd--21)ed, and the resulting top 2 stack items form each
+key-value pair.
 ```
 `` >>M
 "a" 1
@@ -1362,8 +1363,8 @@ Stack:
 ```a* (b >MAP) -> _*```
 
 Iterates through each key-value pair of `b`.
-For each pair: if the [``` Q ```](#cmd-q-1) of the key is truthy,
-then [``` # ```](#cmd--21)s the value and short-circuits.
+For each pair: if the [``` Q ```](#cmd-q-1) of the key is truthy, then [``` # ```](#cmd--21)s the value and
+short-circuits.
 
 
 # CMD: [``` *# ```](#cmd--33)
@@ -1685,7 +1686,8 @@ Stack:
 ```a b -> _```
 
 `a` replicated according to `b`.
-If `b` is iterable, then `a` and `b` are recursively zipped together and replicated.
+If `b` is iterable, then `a` and `b` are recursively zipped together and
+replicated.
 ```
 [1 2 3 4] [0 2 0 3] *` >A
 -> [2 2 4 4 4]
@@ -1965,7 +1967,8 @@ Base-10 logarithm of `a`.
 Stack:
 ```(a >NUM)' -> NUM'```
 
-Whether `a` is prime. Uses a strong pseudo-primality test with a 1/1e12 chance of being wrong.
+Whether `a` is prime. Uses a strong pseudo-primality test with a 1/1e12
+chance of being wrong.
 
 
 # CMD: [``` P/ ```](#cmd-p-2)
@@ -2073,7 +2076,8 @@ Atomic [``` <=>` ```](#cmd--73).
 Stack:
 ```a b -> -1 | 0 | 1```
 
-Comparison (-1, 0, or 1 depending on whether `a` is less than, equal to, or greater than `b`).
+Comparison (-1, 0, or 1 depending on whether `a` is less than, equal to, or
+greater than `b`).
 
 
 # CMD: [``` = ```](#cmd--74)
@@ -2403,8 +2407,8 @@ Determined by first element of each dimension.
 Stack:
 ```a -> ARR[NUM*]```
 
-[``` shape ```](#cmd-shape) but recursively maximizes lengths and depth
-instead of just using the first element.
+[``` shape ```](#cmd-shape) but recursively maximizes lengths and depth instead of just using
+the first element.
 
 
 # CMD: [``` rank ```](#cmd-rank)
@@ -2634,8 +2638,8 @@ Stack:
 Stack:
 ```a (f: b -> _ _ | ) -> SEQ```
 
-`SEQ` generated from `f` successively [``` Q ```](#cmd-q-1)ed to `a`,
-where `x` is the new current item and `y` is the next `b` to be subsequently [``` Q ```](#cmd-q-1)ed to `f`.
+`SEQ` generated from `f` successively [``` Q ```](#cmd-q-1)ed to `a`, where `x` is the new
+current item and `y` is the next `b` to be subsequently [``` Q ```](#cmd-q-1)ed to `f`.
 Generation stops if `f` [``` Q ```](#cmd-q-1)ed to `a` results in an empty stack.
 ```
 0 1, ( ,_ tuck + dups \swap dip ) fold_ 10tk >A
@@ -2649,7 +2653,8 @@ Stack:
 ```a (f: b -> >TASK[ARR[_ _ | ]] ) -> OBS```
 
 `OBS`-specific [``` fold_ ```](#cmd-fold_).
-Note that unlike in [``` fold_ ```](#cmd-fold_), `f` should return an `ARR` which acts in place of the "stack".
+Note that unlike in [``` fold_ ```](#cmd-fold_), `f` should return an `ARR` which acts in place
+of the "stack".
 
 
 # CMD: [``` >kv ```](#cmd-kv)
@@ -2792,7 +2797,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [1 5 3 7 6 2 4 8 9 0]
+-> [6 8 9 1 2 0 4 7 5 3]
 ```
 
 
@@ -3198,7 +3203,8 @@ Stack:
 Stack:
 ```(a >OBS) (f: x -> >TASK)' (n >NUM)' -> OBS[ARR]'```
 
-[``` ~map ```](#cmd-map-1) that executes `n` tasks in parallel; both effects and results are unordered.
+[``` ~map ```](#cmd-map-1) that executes `n` tasks in parallel; both effects and results are
+unordered.
 
 
 # CMD: [``` ~map||> ```](#cmd-map-3)
@@ -3549,7 +3555,8 @@ Maximum of `a`. Equivalent to ``` \|` fold~ ```.
 Stack:
 ```a f' -> _'```
 
-A multi-purpose function for creating, modifying, and traversing nested structures.
+A multi-purpose function for creating, modifying, and traversing nested
+structures.
 ```
 [[1 2] 3 4 [ "a" 5, "b" [6 7] , ]: ] ( dups f>o ) walk
 -> [[1 2] 3 4 ["a"=>5 "b"=>[6 7]]:]
@@ -3756,7 +3763,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [3 2 1 4 5]
+-> [1 2 5 3 4]
 ```
 
 
@@ -3916,7 +3923,8 @@ Stack:
 Stack:
 ```a[>TASK*] -> TASK[[_*]]```
 
-Executes each `TASK` in `a` sequentially such that both effects and results are ordered.
+Executes each `TASK` in `a` sequentially such that both effects and results
+are ordered.
 
 
 # CMD: [``` ~|| ```](#cmd--127)
@@ -3924,7 +3932,8 @@ Executes each `TASK` in `a` sequentially such that both effects and results are 
 Stack:
 ```a[>TASK*] -> TASK[[_*]]```
 
-Executes each `TASK` in `a` in parallel such that effects are unordered but results are ordered.
+Executes each `TASK` in `a` in parallel such that effects are unordered but
+results are ordered.
 
 
 # CMD: [``` ~||> ```](#cmd--128)
@@ -3973,7 +3982,8 @@ Stack:
 ```(a OBS) -> OBS```
 ```(a >TASK)' -> TASK'```
 
-Ensures that `a` is memoized such that subsequent runs return the same value.
+Ensures that `a` is memoized such that subsequent runs return the same
+value.
 
 
 # CMD: [``` ~memo& ```](#cmd-memo-1)
@@ -4014,7 +4024,8 @@ Ensures that `a` will error if not completed within `ms` milliseconds.
 Stack:
 ```(a >TASK)' -> TASK[ARR[NUM _]]'```
 
-Times the execution of `a`, yielding the execution time (in ms) and the result.
+Times the execution of `a`, yielding the execution time (in ms) and the
+result.
 
 
 # CMD: [``` ~? ```](#cmd--133)
@@ -4022,7 +4033,8 @@ Times the execution of `a`, yielding the execution time (in ms) and the result.
 Stack:
 ```(a >TASK)' (f: ERR -> >TASK)' (g: x -> >TASK)' -> TASK'```
 
-If `a` errors, then `f` is called with the error, providing an opportunity to recover.
+If `a` errors, then `f` is called with the error, providing an opportunity
+to recover.
 Otherwise, `g` is called with the result.
 
 
@@ -4040,7 +4052,8 @@ Continually retries `a` until `f` is truthy.
 Stack:
 ```(ms >NUM)' -> OBS'```
 
-Creates an `OBS` that emits whole numbers at a fixed rate of `ms` milliseconds.
+Creates an `OBS` that emits whole numbers at a fixed rate of `ms`
+milliseconds.
 
 
 # CMD: [``` ~+%@ ```](#cmd--136)
@@ -4189,7 +4202,8 @@ Keeps the last emission of `a` per `ms`-millisecond timespan.
 Stack:
 ```(a >OBS) (ms >NUM)' -> OBS'```
 
-Debounces `a` such that emissions only occur after `ms` milliseconds without emission.
+Debounces `a` such that emissions only occur after `ms` milliseconds without
+emission.
 
 
 # CMD: [``` ~^UN ```](#cmd-un-1)
@@ -4197,7 +4211,8 @@ Debounces `a` such that emissions only occur after `ms` milliseconds without emi
 Stack:
 ```-> OSTRAT```
 
-Specifies that the buffer is unbounded. May exhaust system memory with fast data sources.
+Specifies that the buffer is unbounded. May exhaust system memory with fast
+data sources.
 
 
 # CMD: [``` ~^ERR ```](#cmd-err)
@@ -4205,7 +4220,8 @@ Specifies that the buffer is unbounded. May exhaust system memory with fast data
 Stack:
 ```(n >NUM)' -> OSTRAT```
 
-Specifies that when the buffer reaches `n`, subscription is canceled with an error.
+Specifies that when the buffer reaches `n`, subscription is canceled with an
+error.
 
 
 # CMD: [``` ~^BAK ```](#cmd-bak)
