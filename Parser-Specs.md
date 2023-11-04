@@ -1,4 +1,4 @@
-# Parser Specs
+# 
 
 At parse-time, sclin recognizes and parses 3 datatypes: `NUM`, `STR`, and `CMD`.
 For example:
