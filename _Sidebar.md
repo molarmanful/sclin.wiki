@@ -7,7 +7,8 @@
     * Types
       * [NUM DBL TF STR FN CMD](./Tutorial%3A-Types%3A-NUM-DBL-TF-STR-FN-CMD)
       * [ARR SEQ MAP](./Tutorial%3A-Types%3A-ARR-SEQ-MAP)
-      * [ERR TRY TASK FUT](./Tutorial%3A-Types%3A-ERR-TRY-TASK-FUT)
+      * [ERR TRY](./Tutorial%3A-Types%3A-ERR-TRY)
+      * [TASK FUT OBS](./Tutorial%3A-Types%3A-TASK-FUT-OBS)
       * [UN](./Tutorial%3A-Types%3A-UN)
     * [Vectorization](./Tutorial%3A-Vectorization)
     * [Scopes](./Tutorial%3A-Scopes)
