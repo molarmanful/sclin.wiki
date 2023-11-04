@@ -1,4 +1,4 @@
-______________________________________________________________________
+# Vectorization
 
 Typically, most programming languages are not vectorized. An operation like `+`
 works on atomic/scalar datatypes:
@@ -59,5 +59,3 @@ sclin can also vectorize over jagged structures:
 [[1 2] 3 4 [[5 7] 8]] [1 2 3 4] +
 => [[2 3] 5 7 [[9 11] 12]]
 ```
-
-______________________________________________________________________

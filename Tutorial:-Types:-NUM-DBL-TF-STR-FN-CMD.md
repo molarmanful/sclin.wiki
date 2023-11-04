@@ -1,6 +1,6 @@
-______________________________________________________________________
+# `NUM` `DBL` `STR` `FN` `CMD`
 
-# `NUM`
+## `NUM`
 
 `NUM`s in sclin use [Spire](https://typelevel.org/spire/) `Real`s, allowing for
 robust exact and inexact representation of arbitrarily large/precise real
@@ -16,7 +16,7 @@ trigonometric numbers, but become inexact when dealing with irrational roots.
 $PI
 ```
 
-# `DBL`
+## `DBL`
 
 `DBL` is sclin's double-precision floating point type. Compared to `NUM`s,
 `DBL`s trade precision for speed, allowing for much faster computations when
@@ -33,7 +33,7 @@ When operating on both `DBL`s and `NUM`s, `NUM`s convert to `DBL`s.
 $PI D
 ```
 
-# `TF`
+## `TF`
 
 `TF` is sclin's Boolean type, primarily used as a return type and when dealing
 with JSON. `TF`s are perhaps less useful in sclin than in other languages
@@ -46,7 +46,7 @@ $T
 $F
 ```
 
-# `STR`
+## `STR`
 
 Pretty much self-explanatory. Adding a `.` in front of the string makes it
 possible to include escape characters.
@@ -92,7 +92,7 @@ __ "ty"++
 => "rewq\nfdsaty"
 ```
 
-# `FN`
+## `FN`
 
 Somewhat analogous to lambdas or anonymous functions in other languages. `FN`s
 represent their code as a parsed lazy list; this allows you to manipulated them
@@ -125,7 +125,7 @@ multi-line/multi-file commands can work properly.
 `FN`s are almost identical in behavior to `SEQ`s, except for that fact that `FN`s
 don't vectorize.
 
-# `CMD`
+## `CMD`
 
 `CMD`s are almost entirely used internally by sclin to distinguish between
 commands. Documentation of built-in commands is [here](/Commands.md).
@@ -152,4 +152,4 @@ as brackets when building `FN`s. This allows for interactions like `)~` in
 
 `CMD` truthiness mirrors that of `STR`.
 
-______________________________________________________________________
+---

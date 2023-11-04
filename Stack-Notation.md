@@ -1,4 +1,4 @@
-______________________________________________________________________
+# Stack Notation
 
 > _**Dev Note**: I am not too happy with the current notation, so this may be
 > subject to change in the future. I am also thinking about backing the notation
@@ -37,5 +37,3 @@ Other notation to know:
 - `a.x` means a value `x` that is an item in `a`
 - `a | b` means "`a` or `b`."
 - `f: x -> _` means a value `f` that evaluates using the stack signature `x -> _`.
-
-______________________________________________________________________

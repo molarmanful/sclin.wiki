@@ -1,4 +1,4 @@
-______________________________________________________________________
+# Lines
 
 sclin's program structure is rather strange. By default, the first line of each
 program runs; commands exist to allow programs to access and execute other lines.
@@ -50,5 +50,3 @@ Same with mutual recursion, this time using `;;` to execute the previous line:
 I'm still not 100% sure why I kept this artifact of a design decision from lin,
 but I find it rather ergonomic to work with, and I find it to be a wonderful
 mechanic that meshes well with the sclin philosophy.
-
-______________________________________________________________________

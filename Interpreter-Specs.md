@@ -1,4 +1,4 @@
-______________________________________________________________________
+# Interpreter Specs
 
 During runtime, sclin represents each evaluation step as an `ENV`, which
 encapsulates the stack, scope, queue of commands, etc. into a thread-safe
@@ -54,5 +54,3 @@ This is how sclin facilitates functional purity, even though transitioning from
 Although sclin makes it easy to access side effects like the global scope and I/O,
 you should try to ensure that side effects occur in moderation under controlled
 circumstances. Doing so will make it easier to predict and reason through sclin code.
-
-______________________________________________________________________

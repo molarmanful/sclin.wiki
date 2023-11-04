@@ -1,6 +1,6 @@
-______________________________________________________________________
+# `ARR` `SEQ` `MAP`
 
-# `ARR`
+## `ARR`
 
 Backed by Scala's `Vector`, `ARR` is a general-purpose collection analogue to
 lists/arrays in other languages.
@@ -13,7 +13,7 @@ Empty `ARR` is falsy; all other `ARR`s are truthy.
 [[1 2 [3 4]] 5 6]
 ```
 
-# `SEQ`
+## `SEQ`
 
 Unlike `ARR`, `SEQ` is a lazy collection backed by Scala's `LazyList`, meaning
 that computations on `SEQ` do not execute until necessary. This allows for
@@ -35,7 +35,7 @@ $W 10tk >A
 => [0 1 2 3 4 5 6 7 8 9]
 ```
 
-# `MAP`
+## `MAP`
 
 `MAP` is a collection of key-value pairs backed by Scala's `VectorMap`. Length-2
 `ARR`s represent each key-value pair, which is automatically collected inside
@@ -68,5 +68,3 @@ executes, the top 2 items on each iteration's stack become the key-value pair.
   "c" 3
 >>M
 ```
-
-______________________________________________________________________

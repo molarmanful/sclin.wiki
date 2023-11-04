@@ -1,4 +1,4 @@
-______________________________________________________________________
+# Parser Specs
 
 At parse-time, sclin recognizes and parses 3 datatypes: `NUM`, `STR`, and `CMD`.
 For example:
@@ -18,7 +18,7 @@ without backtracking - into a flat list instead of an AST tree. The simple
 syntax also eliminates any parsing errors, since such checks are instead
 delegated to runtime.
 
-# Spaces
+## Spaces
 
 Are necessary to separate consecutive `NUM`s or `CMD`s.
 
@@ -32,7 +32,7 @@ Are necessary to separate consecutive `NUM`s or `CMD`s.
 => NUM(2.3) NUM(.4)
 ```
 
-# Parentheses/Brackets
+## Parentheses/Brackets
 
 If a `CMD` consists entirely of the characters `()[]{}`, then the `CMD` splits
 into individual characters.
@@ -42,7 +42,7 @@ into individual characters.
 => CMD({) CMD([) CMD(]) CMD(})
 ```
 
-# Dot
+## Dot
 
 When not parsed as part of a number, `.` becomes a special form of `CMD`. Unlike
 other `CMD`s, `.` does not need whitespace around it to parse as a `CMD`. Note
@@ -53,5 +53,3 @@ rather as a separate `CMD`.
 1.2 .3 4.+ "asdf".
 => NUM(1.2) NUM(.3) NUM(4) CMD(.) CMD(+) STR(asdf) CMD(.)
 ```
-
-______________________________________________________________________

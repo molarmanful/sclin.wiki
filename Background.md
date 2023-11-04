@@ -1,4 +1,4 @@
-______________________________________________________________________
+# Background
 
 Years ago, I began making a language called [lin](https://github.com/molarmanful/lin).
 lin initially began as a weekend mini-experiment in designing a language that:
@@ -21,7 +21,7 @@ ecosystem as a whole was rather... unapproachable? Foreign? In any case, I
 switched to Scala, which provided the same functional benefits but with a
 subjectively more amenable ecosystem for development.
 
-# Motivations
+## Motivations
 
 Most programming languages have what I call - for lack of a better term -
 "syntax noise." ("Boilerplate" seems to be a reasonably synonymous term?) As a
@@ -72,5 +72,3 @@ The challenge with sclin is to merge these potentially disparate features into a
 simple yet flexible design that can maintain expressiveness over a variety of
 programming paradigms. Performance is not a priority at this stage; as sclin
 matures over time, this priority may change.
-
-______________________________________________________________________

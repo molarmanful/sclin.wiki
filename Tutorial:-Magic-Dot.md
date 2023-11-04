@@ -1,9 +1,9 @@
-______________________________________________________________________
+# Magic Dot
 
 The `.` in sclin is rather versatile in that its behavior depends on what it
 precedes. Here are the rules:
 
-# Ending a Line
+## Ending a Line
 
 Synonymous with `;` - executes the next line.
 
@@ -13,7 +13,7 @@ Synonymous with `;` - executes the next line.
 -> 2 6
 ```
 
-# Before a Command
+## Before a Command
 
 Takes the top of the stack and pairs it with the command to create an `FN`.
 
@@ -27,7 +27,7 @@ Takes the top of the stack and pairs it with the command to create an `FN`.
 -> [1 2 3] [2 4 6]
 ```
 
-# Before a String
+## Before a String
 
 Processes the string's escapes.
 
@@ -38,8 +38,6 @@ asdf
 1234
 ```
 
-# Otherwise
+## Otherwise
 
 Pushes to the stack.
-
-______________________________________________________________________

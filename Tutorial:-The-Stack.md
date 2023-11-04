@@ -1,4 +1,4 @@
-______________________________________________________________________
+# The Stack
 
 sclin is a stack-based language, meaning that computations in sclin are
 primarily centered around a stack. (Wow, how insightful!) Whereas in other
@@ -26,7 +26,7 @@ Here's what the stack goes through:
 
 The stack serves as a way to both return and store data.
 
-# Stack Combinators
+## Stack Combinators
 
 On its own, the stack doesn't have much use. But stack combinators allow you to
 manipulate the stack, opening up a whole variety of options for stack-based
@@ -75,5 +75,3 @@ flip (-) 5 1 -- => -4
 ```
 
 Is the same as `5 1 swap -` in sclin.
-
-______________________________________________________________________
