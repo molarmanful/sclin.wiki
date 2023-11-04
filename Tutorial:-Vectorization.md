@@ -1,5 +1,3 @@
-# Vectorization
-
 Typically, most programming languages are not vectorized. An operation like `+`
 works on atomic/scalar datatypes:
 

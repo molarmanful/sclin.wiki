@@ -1,5 +1,3 @@
-# 
-
 ⚠️ **WARNING**: sclin is still **in development** and is **NOT** meant for
 use in production. Although theoretically possible, I would **strongly, strongly
 discourage** you from using sclin to power any software infrastructure

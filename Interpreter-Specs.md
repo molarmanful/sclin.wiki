@@ -1,5 +1,3 @@
-# Interpreter Specs
-
 During runtime, sclin represents each evaluation step as an `ENV`, which
 encapsulates the stack, scope, queue of commands, etc. into a thread-safe
 container. You can consider `ENV` as a snapshot of the program at a certain

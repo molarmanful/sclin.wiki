@@ -1,5 +1,3 @@
-# Magic Dot
-
 The `.` in sclin is rather versatile in that its behavior depends on what it
 precedes. Here are the rules:
 

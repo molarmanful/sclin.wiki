@@ -1,5 +1,3 @@
-# Background
-
 Years ago, I began making a language called [lin](https://github.com/molarmanful/lin).
 lin initially began as a weekend mini-experiment in designing a language that:
 

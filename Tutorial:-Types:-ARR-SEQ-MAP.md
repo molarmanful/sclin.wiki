@@ -1,5 +1,3 @@
-# `ARR` `SEQ` `MAP`
-
 ## `ARR`
 
 Backed by Scala's `Vector`, `ARR` is a general-purpose collection analogue to

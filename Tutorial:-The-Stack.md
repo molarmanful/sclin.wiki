@@ -1,5 +1,3 @@
-# The Stack
-
 sclin is a stack-based language, meaning that computations in sclin are
 primarily centered around a stack. (Wow, how insightful!) Whereas in other
 languages, you might do:

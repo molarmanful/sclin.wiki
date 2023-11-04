@@ -1,5 +1,3 @@
-# Installation
-
 ## Using [Coursier](https://get-coursier.io)
 
 ```sclin

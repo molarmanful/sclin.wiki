@@ -1,5 +1,3 @@
-# `NUM` `DBL` `STR` `FN` `CMD`
-
 ## `NUM`
 
 `NUM`s in sclin use [Spire](https://typelevel.org/spire/) `Real`s, allowing for
@@ -152,4 +150,4 @@ as brackets when building `FN`s. This allows for interactions like `)~` in
 
 `CMD` truthiness mirrors that of `STR`.
 
----
+______________________________________________________________________
