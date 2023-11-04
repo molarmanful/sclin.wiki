@@ -65,11 +65,6 @@
 [``` >o ```](#cmd-o)
 [``` n>o ```](#cmd-no)
 [``` f>o ```](#cmd-fo)
-[``` _/<> ```](#cmd-_)
-[``` _/>< ```](#cmd-_-1)
-[``` _/x ```](#cmd-_x)
-[``` _/x_ ```](#cmd-_x_)
-[``` _/_x ```](#cmd-__x)
 [``` dup ```](#cmd-dup)
 [``` dups ```](#cmd-dups)
 [``` dupd ```](#cmd-dupd)
@@ -115,21 +110,21 @@
 [``` ~Q ```](#cmd-q-3)
 [``` >! ```](#cmd--35)
 [``` ' ```](#cmd--36)
-[``` '_ ```](#cmd-_-2)
+[``` '_ ```](#cmd-_)
 [``` end ```](#cmd-end)
 [``` E ```](#cmd-e-2)
 [``` I ```](#cmd-i-1)
 [``` I? ```](#cmd-i-2)
-[``` |_ ```](#cmd-_-3)
+[``` |_ ```](#cmd-_-1)
 [``` |~ ```](#cmd--37)
 [``` |^ ```](#cmd--38)
 [``` X>b ```](#cmd-xb)
 [``` b>X ```](#cmd-bx)
 [``` >n/d ```](#cmd-nd-1)
 [``` prec? ```](#cmd-prec)
-[``` _ ```](#cmd-_-4)
+[``` _ ```](#cmd-_-2)
 [``` __ ```](#cmd-__)
-[``` _` ```](#cmd-_-5)
+[``` _` ```](#cmd-_-3)
 [``` + ```](#cmd--39)
 [``` ++ ```](#cmd--40)
 [``` +` ```](#cmd--41)
@@ -236,8 +231,8 @@
 [``` ,' ```](#cmd--104)
 [``` ,,' ```](#cmd--105)
 [``` ,` ```](#cmd--106)
-[``` ,_ ```](#cmd-_-6)
-[``` ,,_ ```](#cmd-_-7)
+[``` ,_ ```](#cmd-_-4)
+[``` ,,_ ```](#cmd-_-5)
 [``` tk ```](#cmd-tk)
 [``` dp ```](#cmd-dp)
 [``` flat ```](#cmd-flat)
@@ -361,7 +356,7 @@
 [``` union ```](#cmd-union)
 [``` intxn ```](#cmd-intxn)
 [``` diff ```](#cmd-diff)
-[``` ~_ ```](#cmd-_-8)
+[``` ~_ ```](#cmd-_-6)
 [``` ~$ ```](#cmd--123)
 [``` ~^ ```](#cmd--124)
 [``` ~^` ```](#cmd--125)
@@ -375,7 +370,7 @@
 [``` ~memo ```](#cmd-memo)
 [``` ~memo& ```](#cmd-memo-1)
 [``` ~memo` ```](#cmd-memo-2)
-[``` ~$_ ```](#cmd-_-9)
+[``` ~$_ ```](#cmd-_-7)
 [``` ~% ```](#cmd--132)
 [``` ~%Q ```](#cmd-q-5)
 [``` ~? ```](#cmd--133)
@@ -383,7 +378,7 @@
 [``` ~%@ ```](#cmd--135)
 [``` ~+%@ ```](#cmd--136)
 [``` ~!? ```](#cmd--137)
-[``` ~!?_ ```](#cmd-_-10)
+[``` ~!?_ ```](#cmd-_-8)
 [``` ~?[] ```](#cmd--138)
 [``` ~?!> ```](#cmd--139)
 [``` ~sleep ```](#cmd-sleep)
@@ -404,6 +399,15 @@
 [``` ~^NEW ```](#cmd-new)
 [``` ~^OLD ```](#cmd-old)
 [``` ~^CLR ```](#cmd-clr-1)
+[``` _/<> ```](#cmd-_-9)
+[``` _/>< ```](#cmd-_-10)
+[``` _/x ```](#cmd-_x)
+[``` _/x_ ```](#cmd-_x_)
+[``` _/_x ```](#cmd-__x)
+[``` S>b ```](#cmd-sb)
+[``` b>S ```](#cmd-bs)
+[``` ~S>b ```](#cmd-sb-1)
+[``` ~b>S ```](#cmd-bs-1)
 
 
 # CMD: [``` type ```](#cmd-type)
@@ -969,46 +973,6 @@ Stack:
 [``` form ```](#cmd-form)s and [``` n>o ```](#cmd-no)s `a`.
 
 
-# CMD: [``` _/<> ```](#cmd-_)
-
-Stack:
-```a -> ARR```
-
-Gets filepath `a` in segments.
-
-
-# CMD: [``` _/>< ```](#cmd-_-1)
-
-Stack:
-```a -> STR```
-
-Gets filepath `a` as a string.
-
-
-# CMD: [``` _/x ```](#cmd-_x)
-
-Stack:
-```a -> STR```
-
-Gets the filename of filepath `a`.
-
-
-# CMD: [``` _/x_ ```](#cmd-_x_)
-
-Stack:
-```a -> STR```
-
-Gets the basename of filepath `a`.
-
-
-# CMD: [``` _/_x ```](#cmd-__x)
-
-Stack:
-```a -> STR```
-
-Gets the file extension of filepath `a`.
-
-
 # CMD: [``` dup ```](#cmd-dup)
 
 Stack:
@@ -1419,7 +1383,7 @@ Stack:
 ```
 
 
-# CMD: [``` '_ ```](#cmd-_-2)
+# CMD: [``` '_ ```](#cmd-_)
 
 Stack:
 ```(a* >ARR) f -> _*```
@@ -1463,7 +1427,7 @@ Stack:
 Whether `a` is an integer.
 
 
-# CMD: [``` |_ ```](#cmd-_-3)
+# CMD: [``` |_ ```](#cmd-_-1)
 
 Stack:
 ```(a >NUM)' -> NUM'```
@@ -1551,7 +1515,7 @@ $PI prec?
 ```
 
 
-# CMD: [``` _ ```](#cmd-_-4)
+# CMD: [``` _ ```](#cmd-_-2)
 
 Stack:
 ```(a >NUM)' -> NUM'```
@@ -1564,10 +1528,10 @@ Stack:
 Stack:
 ```(a >STR)' -> STR'```
 
-Atomic [``` _` ```](#cmd-_-5).
+Atomic [``` _` ```](#cmd-_-3).
 
 
-# CMD: [``` _` ```](#cmd-_-5)
+# CMD: [``` _` ```](#cmd-_-3)
 
 Stack:
 ```a -> _```
@@ -2467,7 +2431,7 @@ Stack:
 Wraps stack in an `ARR`.
 
 
-# CMD: [``` ,_ ```](#cmd-_-6)
+# CMD: [``` ,_ ```](#cmd-_-4)
 
 Stack:
 ```a -> a*```
@@ -2475,7 +2439,7 @@ Stack:
 Unwraps `a`.
 
 
-# CMD: [``` ,,_ ```](#cmd-_-7)
+# CMD: [``` ,,_ ```](#cmd-_-5)
 
 Stack:
 ```_* a -> a*```
@@ -2797,7 +2761,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [4 3 6 1 7 5 2 9 0 8]
+-> [0 8 2 1 6 4 5 9 7 3]
 ```
 
 
@@ -3763,7 +3727,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [4 3 1 5 2]
+-> [4 3 5 1 2]
 ```
 
 
@@ -3885,7 +3849,7 @@ See [``` sort~ ```](#cmd-sort-1) for the signature of `f`.
 ```
 
 
-# CMD: [``` ~_ ```](#cmd-_-8)
+# CMD: [``` ~_ ```](#cmd-_-6)
 
 Stack:
 ```(a >FUT[x])' -> x'```
@@ -4002,7 +3966,7 @@ Stack:
 Caches emissions of `a` with maximum cache capacity `n`.
 
 
-# CMD: [``` ~$_ ```](#cmd-_-9)
+# CMD: [``` ~$_ ```](#cmd-_-7)
 
 Stack:
 ```(a OBS) -> OBS```
@@ -4072,7 +4036,7 @@ Stack:
 Wraps the contents of `a` in a `TRY`.
 
 
-# CMD: [``` ~!?_ ```](#cmd-_-10)
+# CMD: [``` ~!?_ ```](#cmd-_-8)
 
 Stack:
 ```(a >TASK[TRY[x]])' -> TASK[x]'```
@@ -4254,4 +4218,76 @@ Stack:
 ```(n >NUM)' -> OSTRAT```
 
 Specifies that when the buffer reaches `n`, buffer is cleared.
+
+
+# CMD: [``` _/<> ```](#cmd-_-9)
+
+Stack:
+```a -> ARR```
+
+Gets filepath `a` in segments.
+
+
+# CMD: [``` _/>< ```](#cmd-_-10)
+
+Stack:
+```a -> STR```
+
+Gets filepath `a` as a string.
+
+
+# CMD: [``` _/x ```](#cmd-_x)
+
+Stack:
+```a -> STR```
+
+Gets the filename of filepath `a`.
+
+
+# CMD: [``` _/x_ ```](#cmd-_x_)
+
+Stack:
+```a -> STR```
+
+Gets the basename of filepath `a`.
+
+
+# CMD: [``` _/_x ```](#cmd-__x)
+
+Stack:
+```a -> STR```
+
+Gets the file extension of filepath `a`.
+
+
+# CMD: [``` S>b ```](#cmd-sb)
+
+Stack:
+```(a >STR) -> STR```
+
+Converts `a` from UTF-8 to ISO-5589-1.
+
+
+# CMD: [``` b>S ```](#cmd-bs)
+
+Stack:
+```(a >STR) -> STR```
+
+Converts `a` from ISO-5589-1 to UTF-8.
+
+
+# CMD: [``` ~S>b ```](#cmd-sb-1)
+
+Stack:
+```(a >STR) -> STR```
+
+`OBS`-friendly [``` S>b ```](#cmd-sb).
+
+
+# CMD: [``` ~b>S ```](#cmd-bs-1)
+
+Stack:
+```(a >STR) -> STR```
+
+`OBS`-friendly [``` b>S ```](#cmd-bs).
 
