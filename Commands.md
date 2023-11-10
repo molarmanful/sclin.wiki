@@ -238,7 +238,11 @@
 [``` ,_ ```](#cmd-_-5)
 [``` ,,_ ```](#cmd-_-6)
 [``` tk ```](#cmd-tk)
+[``` ~tk ```](#cmd-tk-1)
+[``` ~tk` ```](#cmd-tk-2)
 [``` dp ```](#cmd-dp)
+[``` ~dp ```](#cmd-dp-1)
+[``` ~dp` ```](#cmd-dp-2)
 [``` flat ```](#cmd-flat)
 [``` ~flat ```](#cmd-flat-1)
 [``` rflat ```](#cmd-rflat)
@@ -342,8 +346,8 @@
 [``` ~any ```](#cmd-any-1)
 [``` all ```](#cmd-all)
 [``` ~all ```](#cmd-all-1)
-[``` tk* ```](#cmd-tk-1)
-[``` dp* ```](#cmd-dp-1)
+[``` tk* ```](#cmd-tk-3)
+[``` dp* ```](#cmd-dp-3)
 [``` find ```](#cmd-find)
 [``` ~find ```](#cmd-find-1)
 [``` find: ```](#cmd-find-2)
@@ -2492,6 +2496,22 @@ Takes up to `n` items from `a`.
 Negative `n` takes from the end instead of the start.
 
 
+# CMD: [``` ~tk ```](#cmd-tk-1)
+
+Stack:
+```(a >OBS) (n >NUM)' -> OBS```
+
+Emits `a` for `n` milliseconds.
+
+
+# CMD: [``` ~tk` ```](#cmd-tk-2)
+
+Stack:
+```(a >OBS) (b >OBS) -> OBS```
+
+Emits `a` until `b` completes.
+
+
 # CMD: [``` dp ```](#cmd-dp)
 
 Stack:
@@ -2499,6 +2519,22 @@ Stack:
 
 Drops up to `n` items from `a`.
 Negative `n` drops from the end instead of the start.
+
+
+# CMD: [``` ~dp ```](#cmd-dp-1)
+
+Stack:
+```(a >OBS) (b >OBS) -> OBS```
+
+Discards emissions of `a` for `n` milliseconds.
+
+
+# CMD: [``` ~dp` ```](#cmd-dp-2)
+
+Stack:
+```(a >OBS) (b >OBS) -> OBS```
+
+Discards emissions of `a` until `b` completes.
 
 
 # CMD: [``` flat ```](#cmd-flat)
@@ -2797,7 +2833,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [0 7 9 4 1 2 8 6 3 5]
+-> [1 9 8 4 2 0 7 5 3 6]
 ```
 
 
@@ -3641,7 +3677,7 @@ Stack:
 `OBS`-specific [``` all ```](#cmd-all).
 
 
-# CMD: [``` tk* ```](#cmd-tk-1)
+# CMD: [``` tk* ```](#cmd-tk-3)
 
 Stack:
 ```(a MAP) (f: k v -> >TF)' -> _'```
@@ -3654,7 +3690,7 @@ Takes elements of `a` until [``` Q ```](#cmd-q-1)ing `f` is falsy.
 ```
 
 
-# CMD: [``` dp* ```](#cmd-dp-1)
+# CMD: [``` dp* ```](#cmd-dp-3)
 
 Stack:
 ```(a MAP) (f: k v -> >TF)' -> _'```
@@ -3763,7 +3799,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [5 3 2 4 1]
+-> [1 4 2 3 5]
 ```
 
 
@@ -3825,7 +3861,7 @@ Stack:
 ```(a MAP) (f: k v -> >TF)' -> ARR[_ _]'```
 ```a (f: x -> >TF)' -> ARR[_ _]'```
 
-Equivalent to a combination of [``` tk* ```](#cmd-tk-1) and [``` dp* ```](#cmd-dp-1).
+Equivalent to a combination of [``` tk* ```](#cmd-tk-3) and [``` dp* ```](#cmd-dp-3).
 ```
 [5 1 2 4 3] 2.% span
 -> [[5 1] [2 4 3]]
