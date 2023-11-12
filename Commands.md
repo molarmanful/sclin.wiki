@@ -416,6 +416,22 @@
 [``` b>S ```](#cmd-bs)
 [``` ~S>b ```](#cmd-sb-1)
 [``` ~b>S ```](#cmd-bs-1)
+[``` fs> ```](#cmd-fs)
+[``` fs>b ```](#cmd-fsb)
+[``` fs>n ```](#cmd-fsn)
+[``` >fs ```](#cmd-fs-1)
+[``` b>fs ```](#cmd-bfs)
+[``` ^>fs ```](#cmd-fs-2)
+[``` b^>fs ```](#cmd-bfs-1)
+[``` fs@ ```](#cmd-fs-3)
+[``` fs: ```](#cmd-fs-4)
+[``` fs:: ```](#cmd-fs-5)
+[``` fs* ```](#cmd-fs-6)
+[``` fs*? ```](#cmd-fs-7)
+[``` tcp> ```](#cmd-tcp)
+[``` tcp>b ```](#cmd-tcpb)
+[``` >tcp ```](#cmd-tcp-1)
+[``` b>tcp ```](#cmd-btcp)
 
 
 # CMD: [``` type ```](#cmd-type)
@@ -1606,7 +1622,7 @@ Concatenates `a` and `b`.
 # CMD: [``` <+ ```](#cmd--45)
 
 Stack:
-```a b[_*] -> [a, b*]```
+```a b[_*] -> [a b*]```
 
 Prepends `a` to `b`.
 
@@ -1614,7 +1630,7 @@ Prepends `a` to `b`.
 # CMD: [``` +> ```](#cmd--46)
 
 Stack:
-```a[_*] b -> [a*, b]```
+```a[_*] b -> [a* b]```
 
 Appends `b` to `a`.
 
@@ -2833,7 +2849,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [1 9 8 4 2 0 7 5 3 6]
+-> [0 3 2 4 9 6 7 5 8 1]
 ```
 
 
@@ -3799,7 +3815,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [1 4 2 3 5]
+-> [4 5 2 1 3]
 ```
 
 
@@ -4362,4 +4378,138 @@ Stack:
 ```(a >STR) -> STR```
 
 `OBS`-friendly [``` b>S ```](#cmd-bs).
+
+
+# CMD: [``` fs> ```](#cmd-fs)
+
+Stack:
+```a -> OBS[STR*]```
+
+Streams contents of filepath `a` as UTF-8.
+
+
+# CMD: [``` fs>b ```](#cmd-fsb)
+
+Stack:
+```a -> OBS[STR*]```
+
+Streams contents of filepath `a` as bytes.
+If you know that `a` only contains codepoints 0-255,
+then this is a faster option than [``` fs> ```](#cmd-fs).
+
+
+# CMD: [``` fs>n ```](#cmd-fsn)
+
+Stack:
+```a (b >STR) -> OBS[STR*]```
+
+Streams lines of filepath `a` with encoding `b`.
+`b` defaults to UTF-8 when empty.
+
+
+# CMD: [``` >fs ```](#cmd-fs-1)
+
+Stack:
+```(a >OBS[STR*]) b -> TASK[NUM]```
+
+Streams UTF-8 `a` to filepath `b`.
+
+
+# CMD: [``` b>fs ```](#cmd-bfs)
+
+Stack:
+```(a >OBS[STR*]) b -> TASK[NUM]```
+
+Streams bytes `a` to filepath `b`.
+
+
+# CMD: [``` ^>fs ```](#cmd-fs-2)
+
+Stack:
+```(a >OBS[STR*]) b (n >NUM)' -> TASK[NUM]'```
+
+Streams UTF-8 `a` to filepath `b` starting at position `n`.
+
+
+# CMD: [``` b^>fs ```](#cmd-bfs-1)
+
+Stack:
+```(a >OBS[STR*]) b (n >NUM)' -> TASK[NUM]'```
+
+Streams bytes `a` to filepath `b` starting at position `n`.
+
+
+# CMD: [``` fs@ ```](#cmd-fs-3)
+
+Stack:
+```a -> OBS[MAP["t"=>NUM "f"=>NUM "s"=>STR]]'```
+
+Watches filepath `a` for changes.
+- `t` is the type; 1 for create, 2 for modify, and 3 for delete.
+- `n` is the count; greater than 1 signifies that the event is repeated.
+- `f` is the context, or the relative filepath that was changed.
+
+
+# CMD: [``` fs: ```](#cmd-fs-4)
+
+Stack:
+```a -> OBS[STR*]```
+
+Lists files at path `a`.
+
+
+# CMD: [``` fs:: ```](#cmd-fs-5)
+
+Stack:
+```a -> OBS[STR*]```
+
+Recursively lists files at path `a`.
+
+
+# CMD: [``` fs* ```](#cmd-fs-6)
+
+Stack:
+```a (b >STR)' -> OBS[STR*]'```
+
+Lists files at path `a` that match glob pattern `b`.
+
+
+# CMD: [``` fs*? ```](#cmd-fs-7)
+
+Stack:
+```a (b >STR)' -> OBS[STR*]'```
+
+[``` fs* ```](#cmd-fs-6) but with regex `b`.
+
+
+# CMD: [``` tcp> ```](#cmd-tcp)
+
+Stack:
+```(a >STR)' (b >NUM)' -> OBS[STR*]'```
+
+Streams host `a` and port `b` over TCP as UTF-8.
+
+
+# CMD: [``` tcp>b ```](#cmd-tcpb)
+
+Stack:
+```(a >STR)' (b >NUM)' -> OBS[STR*]'```
+
+Streams host `a` and port `b` over TCP as bytes.
+
+
+# CMD: [``` >tcp ```](#cmd-tcp-1)
+
+Stack:
+```(a >OBS[STR*]) (b >STR)' (c >NUM)' -> OBS[STR*]'```
+
+Streams UTF-8 `a` over TCP to host `b` and port `c`.
+
+
+# CMD: [``` b>tcp ```](#cmd-btcp)
+
+Stack:
+```(a >OBS[STR*]) (b >STR)' (c >NUM)' -> OBS[STR*]'```
+
+Streams bytes `a` over TCP to host `b` and port `c`.
 
