@@ -52,6 +52,7 @@
 [``` n\ ```](#cmd-n-3)
 [``` $NOW ```](#cmd-now)
 [``` $THREAD ```](#cmd-thread)
+[``` $ENV ```](#cmd-env)
 [``` $ ```](#cmd--12)
 [``` @$ ```](#cmd--13)
 [``` @$$ ```](#cmd--14)
@@ -875,6 +876,14 @@ Stack:
 ```-> STR```
 
 Name of current thread.
+
+
+# CMD: [``` $ENV ```](#cmd-env)
+
+Stack:
+```-> MAP[(STR => STR)*]```
+
+Environment variables.
 
 
 # CMD: [``` $ ```](#cmd--12)
@@ -2849,7 +2858,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [4 5 7 9 8 6 0 3 1 2]
+-> [2 9 3 5 1 7 8 4 0 6]
 ```
 
 
@@ -3815,7 +3824,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [1 4 5 2 3]
+-> [4 1 3 5 2]
 ```
 
 
