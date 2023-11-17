@@ -2858,7 +2858,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [4 9 3 2 1 6 7 0 5 8]
+-> [7 9 2 1 4 8 6 3 5 0]
 ```
 
 
@@ -3824,7 +3824,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [3 2 1 4 5]
+-> [4 3 5 2 1]
 ```
 
 
