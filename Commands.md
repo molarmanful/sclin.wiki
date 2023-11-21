@@ -2858,7 +2858,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [7 9 2 1 4 8 6 3 5 0]
+-> [5 4 8 2 7 1 3 6 9 0]
 ```
 
 
@@ -2992,7 +2992,7 @@ Pads `a` from the right to length `b` using `c`.
 Stack:
 ```a[_*] (b >NUM)' c -> STR'```
 
-Pads `a` from the right to length `b` using `c`.
+Pads `a` from the left to length `b` using `c`.
 ```
 [1 2 3 4] 9 0padl`
 -> [0 0 0 0 0 1 2 3 4]
@@ -3012,7 +3012,7 @@ Pads `a` from the right to length `b` using `c`.
 Stack:
 ```a[_*] (b >NUM)' c -> STR'```
 
-Pads `a` from the right to length `b` using `c`.
+Pads `a` from the outsides to length `b` using `c`.
 ```
 [1 2 3 4] 9 0padc`
 -> [0 0 1 2 3 4 0 0 0]
@@ -3824,7 +3824,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [4 3 5 2 1]
+-> [1 2 3 5 4]
 ```
 
 
