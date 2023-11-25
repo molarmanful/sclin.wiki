@@ -18,8 +18,25 @@ Failed `TRY`s are falsy; successful `TRY`s are truthy.
 ```sclin
 "success">!?
 "FAIL""failed">E >!?
+
 "success">!+
 "failed">!-
+
 ( 2 1/ )!
 ( 1 0/ )!
+```
+
+You can use functions like `map`, `mapf`, `fltr`, `each` to manipulate the
+contents of the `TRY`.
+
+```sclin
+"try"@# [.
+  () ( "success"n>o ) ,.
+  () ( "fail"n>o ) ,.
+]: ??#
+
+#try.
+  ( "1">N )! ( =$a. ) mapf
+  ( "0">N )! ( =$b. ) mapf
+  ( $a $b / )!
 ```
