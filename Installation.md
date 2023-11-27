@@ -1,3 +1,7 @@
+## Browser Interface
+
+[Try it on scline!](https://scline.fly.dev) The official online interpreter for sclin.
+
 ## Using [Coursier](https://get-coursier.io)
 
 ```sclin
