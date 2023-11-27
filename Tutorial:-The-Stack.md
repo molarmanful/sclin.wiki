@@ -52,7 +52,7 @@ Or if you wanted to get _really_ unnecessarily fancy:
 6 8 10 rev - /
 ```
 
-The "elementary" stack combinators are `dup` (`a -> a a`), `pop` (`_ ->`), `swap`
+The "elementary" stack combinators are `dup` (`a -> a a`), `pop` (`a ->`), `swap`
 (`a b -> b a`), `rot` (`a b c -> b c a`), and `rot_` (`a b c -> c a b`).
 Here are the combinators, arranged by variations:
 
