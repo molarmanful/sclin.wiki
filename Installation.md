@@ -10,7 +10,7 @@ cs install --contrib sclin
 
 ## Prebuilt Executable
 
-Requires JRE/JDK 11+.
+Requires JRE/JDK 21+.
 
 Download the [latest executable JAR from releases](https://github.com/molarmanful/sclin/releases)
 and place it on your `$PATH`. Verify that it works with `sclin --help`.
