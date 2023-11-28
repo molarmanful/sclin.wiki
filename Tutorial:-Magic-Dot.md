@@ -11,7 +11,16 @@ Synonymous with `;` - executes the next line.
 -> 2 6
 ```
 
-## Before a Command
+## Before another `.`
+
+Executes the next line, ignoring the rest of the line. Useful for post-line commenting.
+
+```sclin
+1 1+.. this is a comment
+2 3*
+```
+
+## Before a `CMD`
 
 Takes the top of the stack and pairs it with the command to create an `FN`.
 
@@ -25,7 +34,7 @@ Takes the top of the stack and pairs it with the command to create an `FN`.
 -> [1 2 3] [2 4 6]
 ```
 
-## Before a String
+## Before an `STR`
 
 Processes the string's escapes.
 
