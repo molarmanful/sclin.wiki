@@ -2601,7 +2601,7 @@ Value at index `i` in `a`.
 # CMD: [``` :* ```](#cmd--122)
 
 Stack:
-- ```a (i >MAP) -> _```
+- ```a (i >SEQ) -> _```
 
 [``` :` ```](#cmd--121) with `i` mapped over `a`.
 
@@ -2609,7 +2609,7 @@ Stack:
 # CMD: [``` :/ ```](#cmd--123)
 
 Stack:
-- ```a b (i >SEQ) -> _```
+- ```a (i >SEQ) -> _```
 
 [``` :` ```](#cmd--121) with `i` folded over `a`.
 
@@ -3139,7 +3139,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [6 7 2 0 1 5 4 8 3 9]
+-> [3 2 1 9 0 7 8 6 5 4]
 ```
 
 
@@ -4105,7 +4105,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [4 3 2 5 1]
+-> [2 1 4 3 5]
 ```
 
 
