@@ -30,6 +30,7 @@
 [``` . ```](#cmd--26)
 [``` type ```](#cmd-type)
 [``` form ```](#cmd-form)
+[``` tform ```](#cmd-tform)
 [``` >Q ```](#cmd-q)
 [``` >A ```](#cmd-a)
 [``` >M ```](#cmd-m)
@@ -98,6 +99,7 @@
 [``` >o ```](#cmd-o)
 [``` n>o ```](#cmd-no)
 [``` f>o ```](#cmd-fo)
+[``` tf>o ```](#cmd-tfo)
 [``` dup ```](#cmd-dup)
 [``` dups ```](#cmd-dups)
 [``` dupd ```](#cmd-dupd)
@@ -716,6 +718,14 @@ Stack:
 `a` as formatted string.
 
 
+# CMD: [``` tform ```](#cmd-tform)
+
+Stack:
+- ```a -> STR```
+
+[``` form ```](#cmd-form) with nested indentation.
+
+
 # CMD: [``` >Q ```](#cmd-q)
 
 Stack:
@@ -1288,6 +1298,14 @@ Stack:
 
 
 # CMD: [``` f>o ```](#cmd-fo)
+
+Stack:
+- ```a ->```
+
+[``` form ```](#cmd-form)s and [``` n>o ```](#cmd-no)s `a`.
+
+
+# CMD: [``` tf>o ```](#cmd-tfo)
 
 Stack:
 - ```a ->```
@@ -3157,7 +3175,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [0 1 8 4 7 5 6 3 2 9]
+-> [6 2 0 7 3 8 1 5 4 9]
 ```
 
 
@@ -4123,7 +4141,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [1 2 5 4 3]
+-> [3 2 4 1 5]
 ```
 
 
