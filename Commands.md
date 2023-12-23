@@ -1310,7 +1310,7 @@ Stack:
 Stack:
 - ```a ->```
 
-[``` form ```](#cmd-form)s and [``` n>o ```](#cmd-no)s `a`.
+[``` tform ```](#cmd-tform)s and [``` n>o ```](#cmd-no)s `a`.
 
 
 # CMD: [``` dup ```](#cmd-dup)
@@ -3175,7 +3175,7 @@ Stack:
 Shuffles `a`.
 ```
 10O>a shuf
--> [6 2 0 7 3 8 1 5 4 9]
+-> [2 7 9 3 1 0 6 8 4 5]
 ```
 
 
@@ -4141,7 +4141,7 @@ Sorts elements of `a` with mapper `f`.
 ```
 ```
 [1 2 3 4 5] \$rng sort
--> [3 2 4 1 5]
+-> [1 2 5 4 3]
 ```
 
 
